@@ -11,9 +11,9 @@ It has no quests of its own. It holds what several mods can't each bring along, 
 1. Put this folder into `modules/` of your AzerothCore source as `mod-cornerstone`, beside the mods that need it.
 2. Run CMake again and build the server. The database updater applies the SQL by itself at the next start.
 3. Every player puts `patch-X.MPQ` from the [**release**](https://github.com/sacristamortis/mod-cornerstone/releases) **with the same version number** into the `Data` folder of the client, and takes out the older patches of these mods (`patch-L.MPQ`). The game must be closed.
-4. **New server maps are needed: yes** (compared with `patch-L.MPQ`). The landscape is changed, so `maps`, `vmaps` and `mmaps` have to be extracted from a client that has the patch. The extractors read numbered patches only: put a copy of the patch into `Data` as `patch-4.MPQ` (or another number that is free), extract, and delete the copy.
+4. **New server maps are needed: yes** (compared with `patch-L.MPQ`, and also with Cornerstone 1.0.0). The landscape is changed, so `maps`, `vmaps` and `mmaps` have to be extracted from a client that has the patch. The extractors read numbered patches only: put a copy of the patch into `Data` as `patch-4.MPQ` (or another number that is free), extract, and delete the copy.
 
-At the start the server's log says `Cornerstone 1.0.0`. Each mod says there as well whether it has found the core.
+At the start the server's log says `Cornerstone 1.1.0`. Each mod says there as well whether it has found the core.
 
 ### Together with Individual Progression's client patches
 Its optional patches S and V contain four tables that the core needs too: `Item`, `Spell`, `SkillLineAbility` and `SkillRaceClassInfo`. The client uses the table of the highest patch, so the plain build of the core hides theirs. `tools/build_client.py` builds the core on top of their tables, so that both stay in force (`--over`).

@@ -161,558 +161,6 @@
   "size": 350724,
   "sha256": "338e4f9438a6cafabbe8024905cc79bfc55a222e5d424ac670f77cde12b96d65"
  },
- "World\\wmo\\Ashes\\AshesCityB.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 36608,
-  "sha256": "24a716fe2b244112e628ba80a251050535c2719eea652b80efb1008edac1acc1"
- },
- "World\\wmo\\Ashes\\AshesCityB_000.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 159792,
-  "sha256": "13f68b31ff99e091c8a4f63f1ca9e4665daec88bd7d65a9bc82c2629ccac60fd"
- },
- "World\\wmo\\Ashes\\AshesCityB_001.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 155212,
-  "sha256": "05e2673878d5049ccdbdc1f51cfb6912b6b6dd977828e7aa4e8954bda30ce0b4"
- },
- "World\\wmo\\Ashes\\AshesCityB_002.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 101446,
-  "sha256": "3744ba6bed912a5c9b8734cafcfc33b632918b01391ee0701477a8eda69adbcd"
- },
- "World\\wmo\\Ashes\\AshesCityB_003.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 1568882,
-  "sha256": "6caf09772d5f3e963f4de426a9f9969621cd3c65ce8e2a6d2efb6d92015a4fe7"
- },
- "World\\wmo\\Ashes\\AshesCityB_004.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 315468,
-  "sha256": "21f64e498c718854e66e0dfa74adc1e64364af54688a4a565afc06ed9bbfc6b4"
- },
- "World\\wmo\\Ashes\\AshesCityB_005.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 489476,
-  "sha256": "d1fe0249a32094eef1850b3fbd64b58f397cb8e1f93954244046e5f4ba6c0932"
- },
- "World\\wmo\\Ashes\\AshesCityB_006.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 91972,
-  "sha256": "82bee735fe797710fcdd80c14b175009bb80e2d4a53fd03d43ab6a5da803aac5"
- },
- "World\\wmo\\Ashes\\AshesCityB_007.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 25408,
-  "sha256": "01cf21a77a92f3182f95ea91230357530b4a5b9520e0bf9cd8b3a32a80a728bd"
- },
- "World\\wmo\\Ashes\\AshesCityB_008.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 30524,
-  "sha256": "8e0bfc12ac3ee0a834b45555605a797422f10996e380772251b221cbf9286261"
- },
- "World\\wmo\\Ashes\\AshesCityB_009.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 49290,
-  "sha256": "80d1032860c2332b4d3dd0e4b2f20926d775a2a92015a079754ae4faabd5e01d"
- },
- "World\\wmo\\Ashes\\AshesCityB_010.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 90976,
-  "sha256": "bba4c7906228d91f2bd853e3c8f49e411b3603a433b3be18187649425d3f75ca"
- },
- "World\\wmo\\Ashes\\AshesCityB_011.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 16986,
-  "sha256": "d2dc1b6d224bc8b9042d3f3be2064b207297ebae272af948b92de864bee0df2a"
- },
- "World\\wmo\\Ashes\\AshesCityB_012.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 23816,
-  "sha256": "bbeba88b897c994ccc0067671c6674ae4f0abac48db92c85a8d4125fe888449b"
- },
- "World\\wmo\\Ashes\\AshesCityB_013.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 45756,
-  "sha256": "2ff0050ddf33297d0a7a4ec169cd16123ed8108ca28bbc88fa20f99aede8fcb5"
- },
- "World\\wmo\\Ashes\\AshesCityB_014.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 56358,
-  "sha256": "e258d0d3899a90db25315ee3ae0ea738e389e7be8dd1c2d7ef0f2248e012150e"
- },
- "World\\wmo\\Ashes\\AshesCityB_015.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 395198,
-  "sha256": "f5ca5c117ad1968c64b78600e303b46bc6df93cb695677c901299629644d1115"
- },
- "World\\wmo\\Ashes\\AshesCityB_016.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 260128,
-  "sha256": "356d0ab26d27ddfb3424948891dae4856be463f4ea75f1dfc1b704a3544e3548"
- },
- "World\\wmo\\Ashes\\AshesCityB_017.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 736818,
-  "sha256": "e04afe1dbce75fcf795c00ef878a80c6b00d2d2011a298b44fdcdbe44c55d7c2"
- },
- "World\\wmo\\Ashes\\AshesCityB_018.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 34726,
-  "sha256": "8157a0209aaa605814690efac784cabaf62bd58a8e721b536fe43ddebc58bb24"
- },
- "World\\wmo\\Ashes\\AshesCityB_019.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 74734,
-  "sha256": "74ed22ac0d9ff5cdceb09a2f1855f91adc330fad9bc4489e9d3adda3b792e546"
- },
- "World\\wmo\\Ashes\\AshesCityB_020.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 90008,
-  "sha256": "46edc346c9d0e456c48085882e47ed31c90c2bab62ce012588c05371565e14af"
- },
- "World\\wmo\\Ashes\\AshesCityB_021.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 231338,
-  "sha256": "878abc013a0ea6d9604e63236b7720a4013a40bb41172eba6fc52c7b985aac98"
- },
- "World\\wmo\\Ashes\\AshesCityB_022.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 1089462,
-  "sha256": "7fb0aec20bc1799485642eba38d2c919222f4e53cc56fdb1c738f2dbd1c22c74"
- },
- "World\\wmo\\Ashes\\AshesCityB_023.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 414502,
-  "sha256": "f3a9bbd159a23d496ffa79139f8794bd64c3f480c794077314c4183bcd94a49d"
- },
- "World\\wmo\\Ashes\\AshesCityB_024.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 77364,
-  "sha256": "56129a9bcf500fa1b02f13af18715b106137577ab01bea966287cbf30a61a68a"
- },
- "World\\wmo\\Ashes\\AshesCityB_025.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 165136,
-  "sha256": "46ab1c9dc7ce2ddccf2d003737880b60a358c4f8f4708b80556ed40587e0cc0c"
- },
- "World\\wmo\\Ashes\\AshesCityB_026.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 108068,
-  "sha256": "f9c1d5bfcd682e83ff006fa67961bfd378f566713a5096d55dbd30a6757e8e06"
- },
- "World\\wmo\\Ashes\\AshesCityB_027.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 111694,
-  "sha256": "e26aa5b030596b3a74a78839c941cfbbca09e068812396ff8b3daead77b4dc9f"
- },
- "World\\wmo\\Ashes\\AshesCityB_028.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 164276,
-  "sha256": "44a5ad0a1d35c6c78e8aa8765f7b44674a7cc1216bab0554934a5fc6c8c3ea39"
- },
- "World\\wmo\\Ashes\\AshesCityB_029.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 172784,
-  "sha256": "d7ef56455f5951a61de27a2133bffd5dc5a3fcecbbbe13fc799953dc3668edba"
- },
- "World\\wmo\\Ashes\\AshesCityB_030.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 106308,
-  "sha256": "b7fb20d4d436176b62917455b3090878eba795e55f545374c8cf58872370b697"
- },
- "World\\wmo\\Ashes\\AshesCityB_031.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 110536,
-  "sha256": "927c26dcd3dc7fc24ab7907ffec16bfadee7138acfb6b0429a890f7347875b73"
- },
- "World\\wmo\\Ashes\\AshesCityB_032.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 78484,
-  "sha256": "a026c81f92a5d36a248bf8d49292704d63b6a70e5aaecd7f4aa9362c68b6a30d"
- },
- "World\\wmo\\Ashes\\AshesCityB_033.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 248970,
-  "sha256": "fe5709fae73b7a5017ff8a8c1f28ebfaaac1d47e01922737503ff2365e0a49a2"
- },
- "World\\wmo\\Ashes\\AshesCityB_034.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 253500,
-  "sha256": "292cc2ddfd8ca939cb0541552a26fb008ee422c00c924110c729ee52b3a46f90"
- },
- "World\\wmo\\Ashes\\AshesCityB_035.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 407694,
-  "sha256": "e0607482f3a0f3ec16423884376a89d5fc7c9214bc16ffb76e5e44640dd977c3"
- },
- "World\\wmo\\Ashes\\AshesCityB_036.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 322664,
-  "sha256": "ac1883805c5a5b3b4df934ebf12de808d89eac15767e66a0c6a068190c3503a9"
- },
- "World\\wmo\\Ashes\\AshesCityB_037.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 146608,
-  "sha256": "84df1f642c74a724854fd3dfaf30b0693c9cc50b5180bff5cf16990ebb103e07"
- },
- "World\\wmo\\Ashes\\AshesCityB_038.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 252492,
-  "sha256": "1fb9e9ff6ebe8921144e9b9cb4d96fdb982419625de6e31e256d43ba59e7ccbc"
- },
- "World\\wmo\\Ashes\\AshesCityB_039.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 84724,
-  "sha256": "d3d0548d1c4948bdd2d5990ce7460c05da3a622cbf371b45738a0840dc60b3a3"
- },
- "World\\wmo\\Ashes\\AshesCityB_040.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 135868,
-  "sha256": "0818ef565ada90e5040656554b4f689e5c7b55ac63cf315ce1fed3b6254a5b76"
- },
- "World\\wmo\\Ashes\\AshesCityB_041.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 13650,
-  "sha256": "7c630516c06f285cbd5925d1e6dd060360cdafefd5a97c4bf90224f4ee769329"
- },
- "World\\wmo\\Ashes\\AshesCityB_042.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 125292,
-  "sha256": "e20896d7cf55af7d38dc36885c8264e6fae6be789808631ea5c5478f7ec33cbd"
- },
- "World\\wmo\\Ashes\\AshesCityB_043.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 20524,
-  "sha256": "2300304ac44e4c19366b83418fadb259e617a633380f29d0f8ea45e3a94b1a39"
- },
- "World\\wmo\\Ashes\\AshesCityB_044.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 129132,
-  "sha256": "c006a31f679a0f44877c3443b9e4d4e79fed4c69f79a4a79cf3ba5250b121474"
- },
- "World\\wmo\\Ashes\\AshesCityB_045.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 100660,
-  "sha256": "a9ddba959dd8592690a0afef9b3e7569e2ff9b2044bd9965f370791202812eb2"
- },
- "World\\wmo\\Ashes\\AshesCityB_046.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 22942,
-  "sha256": "370564bbbf82274c446ab5546882003add11621185b981327a048f5ecb36aef9"
- },
- "World\\wmo\\Ashes\\AshesCityB_047.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 16588,
-  "sha256": "0e087f50084f1f162eee91d3bd9e09f55ebcd26c9184597e6b69962a5447e3a5"
- },
- "World\\wmo\\Ashes\\AshesCityB_048.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 552602,
-  "sha256": "b3dc60013c093416606687d864a8e18961d336f99f37b1050b0266c6b7fc314f"
- },
- "World\\wmo\\Ashes\\AshesCityB_049.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 214136,
-  "sha256": "f256bcb1635251fdfa1c2e5e5cb97dcecacd0fea439251be7e157b0d8ac29c93"
- },
- "World\\wmo\\Ashes\\AshesCityB_050.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 77008,
-  "sha256": "cc5c866392b2c5be72d216a20d05b2ecc54f2a7eb3f5a9b56e1b5b549331a82d"
- },
- "World\\wmo\\Ashes\\AshesCityB_051.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 95636,
-  "sha256": "bbce7ac377401c15343f59ef88270474b83b70a39ff1b8910d91c77945268ac8"
- },
- "World\\wmo\\Ashes\\AshesCityB_052.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 55932,
-  "sha256": "c57e5f3aa441c81992d7b438633e4b506b8cce1b8f690a5b2757ac779b902915"
- },
- "World\\wmo\\Ashes\\AshesCityB_053.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 58452,
-  "sha256": "5813a21bc37e72674c667b3469265e96689eedf6a3cd6527ab007ad1bbf05c04"
- },
- "World\\wmo\\Ashes\\AshesCityB_054.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 60412,
-  "sha256": "ee20c0ef173c4a77c61a1b9f71dfdc5a7c80b12fb879d20fff0ef413d8bbf78e"
- },
- "World\\wmo\\Ashes\\AshesCityB_055.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 179814,
-  "sha256": "563f372963464aa51dbdd90b851c8c5c2705c137826be7308cfc9b0901600b92"
- },
- "World\\wmo\\Ashes\\AshesCityB_056.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 76502,
-  "sha256": "fba9a91b62f030d7bc3b93f73fe98fc2f8b3f8607b9180c02ad965076d86c520"
- },
- "World\\wmo\\Ashes\\AshesCityB_057.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 30136,
-  "sha256": "8bb3b5c6d275c2cf9a23605b57e2ed853a06f6d29e432e75afa16c612679f6a4"
- },
- "World\\wmo\\Ashes\\AshesCityB_058.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 23718,
-  "sha256": "92b6d7ce524bff52ffc8225c183e2c298c6e7057597acb50a00cbe73a1749894"
- },
- "World\\wmo\\Ashes\\AshesCityB_059.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 22334,
-  "sha256": "0a0617b7ac6b06794f4004e39a7895e3d537bc909862a06ea4ef9ac035c93cde"
- },
- "World\\wmo\\Ashes\\AshesCityB_060.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 95256,
-  "sha256": "217503ea101ea8a53cb5a99d5cdf7d2a460b4c9ef480b6e94be5fffe1e9f3742"
- },
- "World\\wmo\\Ashes\\AshesCityB_061.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 92368,
-  "sha256": "daf417ba058682c791ee741d21797653a5a0357289071c785bbfd8ee4afc80c6"
- },
- "World\\wmo\\Ashes\\AshesCityB_062.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 44272,
-  "sha256": "404b15962c9490e0933d3d715b57a13b261584b4b55301b8319865198b02103f"
- },
- "World\\wmo\\Ashes\\AshesCityB_063.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 415876,
-  "sha256": "592f8bb0a7a011e907c3be35cecb2cc8d643325e254f44d1a10fca132d6c8d73"
- },
- "World\\wmo\\Ashes\\AshesCityB_064.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 329186,
-  "sha256": "d3c9ca8f42ccfaa5580accca1674021135ced982c9bc4d36cc1228f92908d085"
- },
- "World\\wmo\\Ashes\\AshesCityB_065.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 1300298,
-  "sha256": "5e068629386e350e308ca93cb7316e0367690a6e74b9e5ada78daf78749ab388"
- },
- "World\\wmo\\Ashes\\AshesCityB_066.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 112782,
-  "sha256": "ad37bb512371782b5d78451a9b9afa4cb6aacd5c3019a347484389d475b31eb6"
- },
- "World\\wmo\\Ashes\\AshesCityB_067.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 241484,
-  "sha256": "43f81614d7ca6b4a9d5b2cfcf9c881027d89beddc5abecd3b9231a9a5b7b2da6"
- },
- "World\\wmo\\Ashes\\AshesCityB_068.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 83194,
-  "sha256": "39fad639166b7a2016b423e2fd1b4771cacca24c23a401756ecb1a114821bd83"
- },
- "World\\wmo\\Ashes\\AshesCityB_069.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 499780,
-  "sha256": "cb7e331e34c57d1b94c1e7c8edbe2977b233b3cd48ad9a45972c96a878e39602"
- },
- "World\\wmo\\Ashes\\AshesCityB_070.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 1321088,
-  "sha256": "5f6916868c7dd183fccd476baa65a75037cf9ef81ff7191ccb33c37c3195f84b"
- },
- "World\\wmo\\Ashes\\AshesCityB_071.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 1094156,
-  "sha256": "976302c362aa8a021c494a99223d721d8c0021d5797410f01020b179c1871fc8"
- },
- "World\\wmo\\Ashes\\AshesCityB_072.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 987224,
-  "sha256": "73c3d8270ac083f330fa11ac8198fd2e1b865e2f053cc90ae06da559e05e711d"
- },
- "World\\wmo\\Ashes\\AshesCityB_073.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 354720,
-  "sha256": "d757e25aaea67b1c85ab29dcf5625a25fe6576b345ea0495eb21c64ae7f223da"
- },
- "World\\wmo\\Ashes\\AshesCityB_074.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 137770,
-  "sha256": "664140438ea64bf8f360436696c89246228a7801a921910d16a6441eff452ec4"
- },
- "World\\wmo\\Ashes\\AshesCityB_075.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 105848,
-  "sha256": "44fa74df3298ec9721c37d5601f397dcede8736f5269b342f6ed3ac78c848715"
- },
- "World\\wmo\\Ashes\\AshesCityB_076.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 8692,
-  "sha256": "c632ef6674f5f01aecd72763156b885e5a1efc80552023f8f6b1535a26779198"
- },
- "World\\wmo\\Ashes\\AshesCityB_077.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 27034,
-  "sha256": "e299f0520f7adfab296412371b44397b5c5183a771239564a87a1a74c1e90c40"
- },
- "World\\wmo\\Ashes\\AshesCityB_078.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 181464,
-  "sha256": "ec91a7b77bddfd652322b9cbc85fda688ee1d86a9551ca6abfa072f830d17a47"
- },
- "World\\wmo\\Ashes\\AshesCityB_079.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 2192,
-  "sha256": "e9a82b3dc3c4215671a02746a05d9bb8302fb636e1752e7883e5978f0d857e17"
- },
- "World\\wmo\\Ashes\\AshesCityB_080.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 2192,
-  "sha256": "fae57904cefbe760137b1566c97250867fa2f987da615f427aa4159122bacda5"
- },
- "World\\wmo\\Ashes\\AshesCityB_081.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 2192,
-  "sha256": "400acd9687407c9dbe95432e3918eaaea9b3c559c119fbc890d4cf9a6a4febba"
- },
- "World\\wmo\\Ashes\\AshesCityB_082.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 20304,
-  "sha256": "708e624ad88923ea1abeea137619f009fe00cb7420fa4a92735874fc7f50377c"
- },
- "World\\wmo\\Ashes\\AshesCityB_083.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 88524,
-  "sha256": "ffc0fea0f45d019e29a72ce2287895bc7f8e052da14d89fa74a99d7259afc587"
- },
- "World\\wmo\\Ashes\\AshesCityB_084.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 104444,
-  "sha256": "304da14d1e401f7175b98562b871d5fa2d33cd972df429d9c35870724d5bcb45"
- },
- "World\\wmo\\Ashes\\AshesCityB_085.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 18474,
-  "sha256": "b41f2f89040dc6797e3f4449ff7e7d0e0c88a37cf7e8459e5f2d130321e307e0"
- },
- "World\\wmo\\Ashes\\AshesCityB_086.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 822022,
-  "sha256": "b26b37bbe4c99eca2a788d4b596e23bd18ad2e24eea135a0542f51797aa95028"
- },
- "World\\wmo\\Ashes\\AshesCityB_087.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 318562,
-  "sha256": "b10f4460eca97a47d76163bc94350e856e7103a68e04e07c951b2d9289e60fb8"
- },
- "World\\wmo\\Ashes\\AshesCityB_088.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 1157838,
-  "sha256": "c50534ac2fd950da99d79d98bd3651128dd436c0980011338df454754ff61bde"
- },
- "World\\wmo\\Ashes\\AshesCityB_089.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 201824,
-  "sha256": "f5791dc501fbb28e6bbf785ef3b52e225402d237f9fe62763502b28fa91a50a4"
- },
- "World\\wmo\\Ashes\\AshesCityB_090.wmo": {
-  "owner": "ashes-of-lordaeron",
-  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
-  "size": 212618,
-  "sha256": "bfeb4983c1086c161431603531c2ee5d411a672be19ff99e1479f11a699593ec"
- },
  "World\\Maps\\Azeroth\\Azeroth.wdl": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
@@ -1367,6 +815,24 @@
   "size": 1852546,
   "sha256": "425b279738682c2a6ff2ca0480ccac2ace7bff7c39a4fa66acd4d0e94ed4d27e"
  },
+ "World\\Maps\\Kalimdor\\Kalimdor_27_39.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1782352,
+  "sha256": "749b44199b1b2979621577625f12a7fe739b07b63c93f170c7846d038f9f5b83"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_27_40.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1572925,
+  "sha256": "c21f2a6b2a524e6b0d8b77da895dbdc39700b9d3564096bb2eb345be4e07bcd7"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_27_41.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1295772,
+  "sha256": "e6e3e20a7a29e799702850c4d28be3e384cfaa74b3c29f07ea71902b11747662"
+ },
  "World\\Maps\\Kalimdor\\Kalimdor_27_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
@@ -1409,29 +875,35 @@
   "size": 1647166,
   "sha256": "02edbf534c52f8c5fab94fcfb68ebda618c287ab1d228d77589b2c675575ce7c"
  },
+ "World\\Maps\\Kalimdor\\Kalimdor_28_39.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1699894,
+  "sha256": "e1ad509b27ea8d05dd403ffd15c162914805a54b61526529050ffd088803f718"
+ },
  "World\\Maps\\Kalimdor\\Kalimdor_28_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1916750,
-  "sha256": "a9f48eab3d26a2f212b5b741863e717b81c0b1ab7c3feba0bdd742322ac90c4a"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1918206,
+  "sha256": "70adee690dd57323c352a7b9fb01ae94c68afebed39ab430b5fcc78c92a21b69"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1710177,
-  "sha256": "bbfaae8ba41fd5fe88ec0e2539c665c00ee9d5d59a54317d87004b88dcaf8bf8"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1712729,
+  "sha256": "e14ddf1e92f3cfcbd0fefb56713fb869e3ac03d2bc676912c9ca04a0c98a4ec7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_42.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1555748,
-  "sha256": "329443007a8385b6062f63388272cd5063c7ec65b7fc2bb3dd15c2a8df468059"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1556136,
+  "sha256": "fb4b56ba025b703118ca209ef84c61ffd045ea04173019dc58e7d7b593c01e7d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1531971,
-  "sha256": "8027a54c046191d80c15456d7f67d1bd89edabd233a20f01ea147f656a65ab70"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1531951,
+  "sha256": "0d888f5eeb04a97a288681a67aa4f231fc7051cb4ee3951a2bb4f7cf8102d4fc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_29.adt": {
   "owner": "landscape",
@@ -1439,29 +911,35 @@
   "size": 1413951,
   "sha256": "4d2702da3f899ab9f96c05ace982a5ffb6df4914222c7ff47b361248904e57c2"
  },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_39.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1121488,
+  "sha256": "4d0975aa1112eeb65302499976bcc898c148404eb768300518892f21702e3b2c"
+ },
  "World\\Maps\\Kalimdor\\Kalimdor_29_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1927238,
-  "sha256": "10dabbf83b0a6280fc5d640bcc10cdcb828ebb7c4c6c3fc405a2b737a96b2d69"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1927354,
+  "sha256": "deb9a7de1e98a7f619bc35420f76ae4fa498a02ad09c361be441d35194d9ad99"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1833515,
-  "sha256": "9350d16e7ee5e16a195dac8c6d39675b6e32fdfc5ae4176faad5c71b92194ffc"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1835439,
+  "sha256": "10618591bc648a8b3268aca479f525b56bc6c63887701487f2617ae3b8b4a550"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_42.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1625279,
-  "sha256": "4166527581f7e768c69d06fc935a9f2aacd2f4a07ef0dfbd078b0a25cd2574d7"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1626959,
+  "sha256": "64c8e740915491edf60cf38b3ea3192486cecf93e4ea67aff2ee06f8ad582470"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1826256,
-  "sha256": "ddca153d67af92582e16d1d7dbb7b7a662658577cd297e6136d4481fa214cdda"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1826516,
+  "sha256": "7ed6d85f27691f3dba0fe42159a2bd32e650819bde11c2e4a24d8f99318428e9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_27.adt": {
   "owner": "landscape",
@@ -1481,29 +959,41 @@
   "size": 961425,
   "sha256": "3f68338fcb9e50a91dca99e02c93c5d48999a189a00863f66ffbd699c517fd4a"
  },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_38.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 433545,
+  "sha256": "a7dfedf98d8edead6e9ef42ea03dba10df1331e3e643fac48eafceea5baa5333"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_39.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1176314,
+  "sha256": "f42373ee9f3b3055333acb417ca8cc532d9a480be10a6bb89eb2567c389dd22e"
+ },
  "World\\Maps\\Kalimdor\\Kalimdor_30_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1937577,
-  "sha256": "d24aa3865bdfbf9cbdcd2d57ec43c61088e9e44cbd43dfaa3be876d0d93f438b"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1937385,
+  "sha256": "739acdd2aa43a9f7aa41305f4e91bd5566497d974d6e2b3fcb2af6ca00210b9e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1731045,
-  "sha256": "be46c386a1b8a0970db6c6bfb87b902ac5b3029b8896042be22dc8b9b4a20392"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1733013,
+  "sha256": "a32156c50724c959272faead94d2dd52ea8f21098746f60b24eeb4fddc700424"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_42.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1049812,
-  "sha256": "7fc060fdb75d83b70c276b4a58ecec7389bc6dd967e833a6a9e097c435c50e9d"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1052528,
+  "sha256": "6d89dea578bc269ac5a197b270c1db624de011b5590f620b9a27fe61a0ab8b7e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1448965,
-  "sha256": "27cf593efe1813eb97c97c6d0ac0c3fecea39cfdc64a6f527bc3cd959177e7c5"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1450029,
+  "sha256": "8e9cd39cf2efd2f4abe6f8827ce17b6cd38a5f77adc8a52fee2a9186fdd58e90"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_28.adt": {
   "owner": "landscape",
@@ -1531,45 +1021,45 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_37.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1304027,
-  "sha256": "cefe8d33c1bc8aa94d647bbbe9ce3a8bda6f3411e547b9785dd8bea3ea84131a"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1304067,
+  "sha256": "74c279e61eacf856636beba29deeff1f4bfd535cafc774db708a9aa9210e726c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_38.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 968916,
-  "sha256": "1c3128342244670cd3570a5a2338771161eb9acc7e2be5f8c6d9e1a35ce1a9b0"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 970316,
+  "sha256": "e06683ebb74b44b9a735c77caecbeabeb6b89bb902cab7194dba5256721b5db3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_39.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1737449,
-  "sha256": "6f4cb530cd0046e62427f9b2e73080e0415657ed396b36c2a2094c07a10d6d21"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1738705,
+  "sha256": "20607233b523445dd72224bc545e9e5f067895a8d565b7600bf7638681266074"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1855342,
-  "sha256": "c5302938e4fbb0da6f9814bc670c50d00f7f7f14312344c67117823d64804789"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1857823,
+  "sha256": "d8173248d9643bb1bf131c9b7041382c92feb421fd16c8d4846dec1ab6e536d9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1849232,
-  "sha256": "ccee674e6619c4b01890a9a2270c411cc5b3d8847983c6b1ecd7d818d44b391e"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1855276,
+  "sha256": "f5f02141bbc30f72ed98263992a130de27400772660af71fa4a4465a73a9acb8"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_42.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 866577,
-  "sha256": "c78dc8d28fde723626282154b3f23d055f481ad6d5b5fd1ce3f269e6f93a45b2"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 873497,
+  "sha256": "46f926be7f1c6fef831a9ba9e622d778a235768e5d5c4ae1886f8e28fb16929f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1157829,
-  "sha256": "7a526448f0c8586516fc19b24503374b7083dc611cdc1201386caa4cf654dc06"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1158497,
+  "sha256": "96c190b8f6f9c66e0627b2f004aee192ee7b1bb06bab9ea938c754f8dcfa73a6"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_45.adt": {
   "owner": "landscape",
@@ -1645,15 +1135,15 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_27.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2060922,
-  "sha256": "c1ce3a4641d2d5db860900bc66bed1ab52896adf8473184472ca2dd105711b2b"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2060758,
+  "sha256": "ae00233756afac5ee4821a8c860138512475e2ee6ae18c7894dbe99aa90f6404"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_28.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1827623,
-  "sha256": "0e26dc810f3d858a24b2a3cc366b5a882dd2f4ec4e9168fbd8bd21e18ca5e2d0"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1827779,
+  "sha256": "3791d9c51ae4d6124b98dcfbeddf99014243b581146e7208c9a3210db671a505"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_30.adt": {
   "owner": "landscape",
@@ -1661,35 +1151,41 @@
   "size": 1039773,
   "sha256": "f1af83444bd24e275217f73cb07539d36a5907103c6367e71cdc59cd96832826"
  },
+ "World\\Maps\\Kalimdor\\Kalimdor_32_37.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1754559,
+  "sha256": "ad81aac6996502e754af3b770fc6497409b374e63325523b553373a6ae65648e"
+ },
  "World\\Maps\\Kalimdor\\Kalimdor_32_38.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1343287,
-  "sha256": "ae3e68d1ee0436ba6700bb5947abaef0efbbf022c56ce54ef107e96cc5f7aea1"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1343247,
+  "sha256": "f75f2f252ed14e1dafd9abbcbc9322d3cec13942a26762053f1889ae795e6de8"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_39.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1463150,
-  "sha256": "a0aa4030044809e451c3dd35fe6666cf23bb9e83b9b43cc78ef6e1f2227eba74"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1464514,
+  "sha256": "332394546c47558a53c69ebccdc068231291ab1601e4fadc465739f2cca1cf00"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1796860,
-  "sha256": "61571c9a112085fe6471c9d0bef015cb28563ed3e6cab80df6ac49323a5195a6"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1799200,
+  "sha256": "3188e35bc8240e3e0cc86dc33def437785b0597bbeb771c89d9fdc415b9d85c0"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 925092,
-  "sha256": "810654019036082d4d2e2ceae1f0d24235da60f069aaeabd74fb51b081fee3ce"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 928228,
+  "sha256": "a85c0c300b8c7a8df40d176ecbbf3f260882262f3f83fb3df4f1ec03fbe5c4a9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_42.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 395486,
-  "sha256": "ae6b1004bdee4b6c6020d8d50d55514ef903b0c46431c74af67f75da1df98055"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 396950,
+  "sha256": "d9abd3db302c7c45ff26037e47a043630a2cf897fad935a1ba482cc245567fee"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_43.adt": {
   "owner": "landscape",
@@ -1783,27 +1279,33 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_28.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1779145,
-  "sha256": "c19f32a906007f626ac2baba7de7c0acf4c818caeef6cffd539617df75387be4"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1779077,
+  "sha256": "138b3068f8bac33899fd7b93b833149096ddb8d21e3dcc688dc63de5eed35fd8"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_33_37.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1708131,
+  "sha256": "1b7702e5fe206aad3c0ba744bc31cf562ad2b582ffb32b8c691e099e4a46ae59"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_38.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1253388,
-  "sha256": "3a316f0f2c78a46aa761cdd67627e9db32c0ad2e87d5af852f53c25ec3e8d244"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1253512,
+  "sha256": "f09e0a4b99a03f893b87e3e2b45f7907884dc74eb399794648ac98a409ba88bc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_39.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1000241,
-  "sha256": "fd57bea6373b81aa43c10638812e84009d64a3a3645f720804d63fd92e9f8f60"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1000345,
+  "sha256": "c57331645a921cde8786e0d94d21728ffb71294325986029088f3ba590b4b8f3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1709703,
-  "sha256": "109e4ed1dd312c3af61ce97eb836d3f65be1013abcebe53c5cb62cee28289a11"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1709319,
+  "sha256": "5e95a420d4026fcefa9529f39a78e492de83bed84b71366f27c465f47084bf66"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_41.adt": {
   "owner": "landscape",
@@ -1819,9 +1321,9 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1188740,
-  "sha256": "07d92a3bcf358d18f661360e47852f8cf8370cec0009026e52e6160c66657179"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1188048,
+  "sha256": "304819250ce40c6f2641a080cdeb7f04766b13be23f039fb5c36acdb09cfc034"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_44.adt": {
   "owner": "landscape",
@@ -1897,9 +1399,9 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_28.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2031731,
-  "sha256": "951c44d96f07426c4ce33aca0a7e3f377d622532b7404cc8e56a54c8c411a63e"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2031807,
+  "sha256": "65ece39b4ed5194de0a91fa3742aa33acdbc48f740da1fc28fa5aed728c157e1"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_38.adt": {
   "owner": "landscape",
@@ -1921,9 +1423,9 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1634766,
-  "sha256": "83b7ef1779798d4dbe431b6e82ef3fcb4858dd9eb94d100f431083060de1b2d7"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1634922,
+  "sha256": "806659ab818ea25c22a84a2da2af0cc2c5e56355e924fa85124e4250dac11f17"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_42.adt": {
   "owner": "landscape",
@@ -1933,9 +1435,9 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1291270,
-  "sha256": "8393316bd8ecb2ea640bb19064c814b0edfd627f6f045476e4db822c64305a14"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1290738,
+  "sha256": "0fe5881f22fb7e0312ea726537fa2db32b3e3f52fd16c7244079fc329f30f914"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_44.adt": {
   "owner": "landscape",
@@ -2005,15 +1507,27 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_26.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2008467,
-  "sha256": "b7b52ca71f61ea68a2a7ceca8a087e55140a7fce2d03d574ce52e09fc6585121"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2008587,
+  "sha256": "f36d30664c2a8008b49b31bd8a9ae948b6aeb05aef566efb6243d5972781049f"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_35_27.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2077710,
+  "sha256": "a3ad0ac727c3b4558894d83177336fe46429d5046b272e0ce2344d40fced50bc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_28.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2087376,
-  "sha256": "c29beb2ce3ac971f34416c807f922eb94882ffb7d67a030f2e3fcd20cb3d42b6"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2087604,
+  "sha256": "9353f5f257bdf710e64489ea8f12fcd9adc1a85b788f4685fde7c5441fb37d45"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_35_29.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1805288,
+  "sha256": "e598c172cac84244920b20a780eadfe5e246b63bb7c1c1757bf4f396adc03fe9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_38.adt": {
   "owner": "landscape",
@@ -2023,21 +1537,21 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_39.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1551665,
-  "sha256": "5bdd2e495324dff56636ad382286628737efe89ad43b721a3aaac6b865f90ea0"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1551713,
+  "sha256": "2353775cb58b71cf076dc232d83027482e604f82e1fc1061624647c65bde9f7a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1738570,
-  "sha256": "a200ae1dc8e801425650cf13e5e5fe9f63af3779f0cfa37070310d9c07aec5b2"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1738534,
+  "sha256": "6c98c61555c21fc8972b9dce3f436eb53b16e6493829627e73dfa88ad1191884"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1733475,
-  "sha256": "f7580665902bfbab33d64e46260ad66f28f3e3c226c44fe0e31888fb1d093646"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1733819,
+  "sha256": "da76774ce42ce5e00fcf851244f32a3437b81fdae3dbb4ccb53bf9295d2d079b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_42.adt": {
   "owner": "landscape",
@@ -2047,15 +1561,15 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1001878,
-  "sha256": "cf9b827c6ee75c07b92b02a3c10b6fa7150cda13889025688d2116d7311de080"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1001874,
+  "sha256": "5a8725abc72e055ce8f3ded193094422b02ecfc655bb429872e8906839ac9e0f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_44.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
+  "origin": "Blizzard's map, reworked by the author",
   "size": 2030887,
-  "sha256": "c5f6b2db05fa65781bb7560502c1d98254fdb8b6d5bfb05f74169573163c86b0"
+  "sha256": "3f7d79366e19cb3f3d86f81f68c0a5b60be7689f6d7f0a3f895728f1e9d7cca3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_45.adt": {
   "owner": "landscape",
@@ -2113,39 +1627,45 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_26.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1714933,
-  "sha256": "7bced19a8b82434cbfdd59b04a4aea46a9e99c5fa3ccfc48a5a37434c28ef573"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1714825,
+  "sha256": "010144dba5f970c9bda8f6160c883d3244ed1918121d2bcfc1033fbeea93ec78"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_27.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2033521,
-  "sha256": "13deb956f17ac34e162fe794975e513ffc5b15b79da8226e746beeaa1200128a"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2034030,
+  "sha256": "7c61ec8d5c9336944f4fad7ab2874dac2e58e2be328654ac051caeb30f353716"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_28.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2015733,
-  "sha256": "0901bc73dfe3d3b741ad24ddcce670bd9a42a53b71fc1a1685c0af48a23eedd6"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2016293,
+  "sha256": "ff686320526df2b926a2e9adbdcbb2313d9134aa5b7c74d21a8ef642ba2a3bb7"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_36_29.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1883576,
+  "sha256": "44dc2f349aceab6f3170a4697fd4cffef38b1a8ee343757019f72c38e8916b10"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1619874,
-  "sha256": "c86bbc1dd478ebff30d2af4c0edaba2335d63e985cf636c15c2f4631a4d07e92"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1619858,
+  "sha256": "599b1bb2b3e7bd5088cf83a6364792f77c0fea18c9dbc6b6b25919cbc47e52bc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1591222,
-  "sha256": "0206ca41d95bb4281fffbe03fbe1cb0f3661ab1b44e14f5453fa84f116796cc5"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1591370,
+  "sha256": "cbd6197ef7a611f4542910c7d57891f33b86989d1caf63ef0a69334be7321aa1"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_42.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1655049,
-  "sha256": "2ed8f02c600a8ca5dadabc358176940bee86dfb23dea33c866b50cb0957f9db6"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1655273,
+  "sha256": "54d3712f54dc794718294b102ce9849d563f310e765d73bc66abfcda849a43b5"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_43.adt": {
   "owner": "landscape",
@@ -2155,9 +1675,9 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_44.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1281414,
-  "sha256": "aabd0d786a59722f8119376e0916af83badd74a46901ec210aeb0fbfb99bb145"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1281458,
+  "sha256": "1245ba6c238480080988ccbb29bb79d912cd97ffbe51b0c110db047cb6741557"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_45.adt": {
   "owner": "landscape",
@@ -2203,63 +1723,75 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_26.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2076908,
-  "sha256": "bb8cbe495a2470f598d39a3303da533e6ff9c0432e67d7b2059cf5c319d8ddd6"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2076600,
+  "sha256": "04432e942125ee446fcab6d21a25c5b86db34b70aa1e5dabf36f4842fd41b2e2"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_27.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2010255,
-  "sha256": "a2cf4abd66636e332e7558f938b308cb797854266c411b828f53bbd79f0b15e5"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2010431,
+  "sha256": "9f474fc7d5ba5835304dc41a3bc04b349263e2d5a4033609cd9ae52d64515374"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_28.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1937196,
-  "sha256": "1b07cc39ca7cf4671687c551a82c72fc6867dd43ef58e08d1ab150da80c8b475"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1938132,
+  "sha256": "5d3b9f6387ecae166a1591e0e76eadee61e9da404ce03d903af812217998072b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_29.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1744926,
-  "sha256": "12f2eb90c47284531903c1bfa80f14dc39011b9b54b9adbf1b98589c3886d135"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1745206,
+  "sha256": "160668eafd4d590ccdb4bdead172a046d05d19d97acc8cb378ac46ee53426f99"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_37_30.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1727040,
+  "sha256": "049fee269cee0996f24575519ecd47ee196ad2f62444b5ba443ebe70cd9c931b"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_37_38.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1776923,
+  "sha256": "fe254c518dc6e8270d68b094e91da3e246503beab99928329eac828a52b4f78c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_39.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1683266,
-  "sha256": "ab8831fef32da009b7a4202862b6c5ee2bbbdfc6c40d6ed8bf281da05eb274d3"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1683350,
+  "sha256": "b88ce124db6bb0645c8f52c547fd6d1240314b25a8f7d097e76244f838534985"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1734450,
-  "sha256": "6a97353a1efc4b0751fda0cf7ffe2ba37da7654f4c41e39770bed9333fa163e2"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1734562,
+  "sha256": "f804b2471f023c24713104b80124ec6ea41b531f0f1e47d8bc7e05e739bbf2aa"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1369803,
-  "sha256": "1ade9b67b7be35a357870f7bd3775d00f834613676fd16909bdec967cc759ab5"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1369723,
+  "sha256": "d95120f40e27bfa7ec6f1300557c988d3bc9700ed5e48886704a0472c9a2d811"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_42.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1578549,
-  "sha256": "7795814b5f227fd1971668157f6664e77e04e5c05f049413932154b6b3a38d42"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1578593,
+  "sha256": "ee318047ef0e4be28e0ccca38eef21f945a66bbe4f453666841fb0b9049314c7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
+  "origin": "Blizzard's map, reworked by the author",
   "size": 1420674,
-  "sha256": "5a3ca6786c4444761f14cbba5094b4cee12f8606e160fd278dd04f8d32201a60"
+  "sha256": "6245fc8ea122516be48d6209de3e480ddba99f6162c19e41632055a53671f973"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_44.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
+  "origin": "Blizzard's map, reworked by the author",
   "size": 1431256,
-  "sha256": "dc4a68f50e566feaba7432ebf580e221fa5f3e268f692f8134a46e5cfd50707d"
+  "sha256": "e39e9e9cf2ce6be7398ffa11b592bb74f64d36a81f1875002a397b77a41fc16e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_20.adt": {
   "owner": "landscape",
@@ -2299,63 +1831,81 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_26.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2055416,
-  "sha256": "99206d06b2442719ac6aac86234a7f44c8bad42800403d0cf34d808376bb1382"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2055528,
+  "sha256": "1a6b1394cf3e8064b989b10c43670b8b4066a42a36986553441f673a60adf7cc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_27.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2011394,
-  "sha256": "2c3568011f5d0137252899893dd0680d047aba6fdf8563384544bc422d817b14"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2012022,
+  "sha256": "96ec57d6e6a02a33dd5cb08d0fc084ef7eb6011c076e1fe39cb6341f7ce240ab"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_28.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1867251,
-  "sha256": "45d17ce9d97054742e49dd5fe56fff4ec360e75a17a4fff29bdc9a7c9b7fa950"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1867979,
+  "sha256": "0e568d5378c101f363927bfb4760a1cf9ef2fbb5d92cf1282e3b364907fb54b4"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_29.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1877556,
-  "sha256": "8528459af76023d9d10640302dd7fd8262de662ab25538f0219698e19d75185d"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1877720,
+  "sha256": "f4853b8c857b56d7d10611505524ccdcba90b58e4d9c1a80f482975f9caefc60"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_38_30.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1910903,
+  "sha256": "2efc5794cee0e7cd6c4c6cf3ad187c66eeb2cd271b1432e01eb8cace3f2731ea"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_38_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1754002,
+  "sha256": "b38a771b56c89baa50c4850a3a6bc3056371253b4af91e274999617874c04475"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_38_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1779270,
+  "sha256": "2d6175eaecd9768d3597c5345bbb345b26d102c456b756062d36c7adfc54cb08"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_39.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1679466,
-  "sha256": "03e0593d71a842628ddf80806a59ee28deb827c556bf48fc444a5f4ab8883113"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1679510,
+  "sha256": "e52b291a1916517d33352d30e12fc5f1a6be8283f11ee38efcfccb8b133e3c17"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_40.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1890649,
-  "sha256": "89bbc73f5112a92037e1ae323eb39bce7d77a7e3f5047f84bfcea196c2a0f933"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1890589,
+  "sha256": "3043686f1451eb92d7f6b62169369bf828f36caae20963f7084da4e492bf1452"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1482414,
-  "sha256": "644794a05750d77533ea0a2b7642848c87fdb68c2c80ee7b01e70bf79da65f4a"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1482654,
+  "sha256": "bd77eeefc22906d2346441600b4cf59110b0c201a39afc2b06f5ed6a911f45b6"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_42.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1664652,
-  "sha256": "3b3caabae3a264fbd1fc6ab61133b90ffb8e88352d71a057dab82e8b138ea016"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1664696,
+  "sha256": "638cffb24deea34ed9ba19e717b8db19aade24656ddae5ed47e382ed406bbc52"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_43.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
+  "origin": "Blizzard's map, reworked by the author",
   "size": 1612652,
-  "sha256": "57b1b1a6c0b2cc81effaa8d00b6c25a84bdcdc1e5361669f4c9d58545c45610e"
+  "sha256": "5b6d9e35115898a31801a1a0a646f3c553aecbc964c3fd7b254a5fe4efbc9fec"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_44.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1671896,
-  "sha256": "29f9e180f8ba00131afaf3572d02bd3a202159e0caa4112fb3b1a80a22652768"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1673960,
+  "sha256": "bb07836d3d4c541481e2311f5d0ba3ab067cb49bff9899b86246509cb2ab97d9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_20.adt": {
   "owner": "landscape",
@@ -2383,45 +1933,57 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_24.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1491380,
-  "sha256": "61e413e1591378517e50f0a81b0b54b30dff693cfb214f29a14b871a3032fb28"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1491556,
+  "sha256": "53325be0a17cdfdb399deb9afdd8438011a837248d700c05b241edb703d3a760"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_25.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1977982,
-  "sha256": "ba6403b0912641aab62c82d096731eb370b9c0eceab6f65add769a253997ce12"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1979102,
+  "sha256": "03231b0c8dde8f91dd75d132e7a2f0150be4af1e9599d4590342ca1e3939699f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_26.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2032169,
-  "sha256": "ffbfbc58914bcb94edc08f598c1cc0878c79a1f349a44d3e9506fc8e4f0cd555"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2037021,
+  "sha256": "6a58500630f8b8fee9ee7fdec85a6615092b695c265f757084c676a5e4e6c080"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_27.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1584613,
-  "sha256": "dc317b83eed81872c3a0ecb66eb497d05a5853d7d133f45a8be4775125d2798f"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1584805,
+  "sha256": "0f234b9cdebeb97673c965d60eb3d5b8ef88baaaef237726f45c8dfc7323da0d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_28.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
+  "origin": "Blizzard's map, reworked by the author",
   "size": 1162973,
-  "sha256": "a09e04d7c2cbe0f24594a0ec7573f5fb0dc953522c3f35733d4f0aad23ae154c"
+  "sha256": "ddf6fd98987962faf6f44075285eb24590f9a6d0220c76d33f4eb080ca75e122"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_29.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1499209,
-  "sha256": "dff7cdd82841a740e6fa75db13392ad5cf508c8911fc4f3fe3ad49dfb5fe8d26"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1499333,
+  "sha256": "63b7b54f6ce69a0762f9c55e8d79d51f0490e872f3e5d10f79153f04549c8554"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_30.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1554247,
-  "sha256": "1b1e3cb1017beb01f240f8f9a342b4db0d455afde030918c7982ec87d33f95dc"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1554831,
+  "sha256": "3d47a562736de17fc4048beb1929afc6a3700c195e83be837c9a47045bc6aa3a"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_39_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1452863,
+  "sha256": "cbe236d587bb0a41deeb6b900f1daa7f08d3fdb1281cb9e8fdd7ed7b1e873127"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_39_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1519642,
+  "sha256": "d183f6665bbd0a00ea45f952e7aeecb59a36ff826491b0a7f0575ad8996e421b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_40.adt": {
   "owner": "landscape",
@@ -2431,9 +1993,9 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_41.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1465967,
-  "sha256": "bba5788eae4c2a2860bd18c17f5b703405ab5049551a294f9cf91751e9bfc062"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1466247,
+  "sha256": "18e0a796866612486ae90e2ee8f8277f2418044e6c108dee3d65d93245013ad9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_42.adt": {
   "owner": "landscape",
@@ -2455,15 +2017,15 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_22.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1636822,
-  "sha256": "67358deca56141d8cc1345936e42241a56235cf27a55841e29330cf1adec55e0"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1636766,
+  "sha256": "570c62adbb03887cd56febfe003b6d2bb5a1c6e2fd42f124e111aeecfb1b37c3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_23.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1806534,
-  "sha256": "e525d39e9cf4d6067c9d6f754c438a752ba634e3cdc45c1e555464b2f9c5082a"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1806618,
+  "sha256": "c6eeae64ab5249c2292c4cbea5f07e9fbe12e7362a8b7d466c11c97ca71f215d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_24.adt": {
   "owner": "landscape",
@@ -2473,21 +2035,21 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_25.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1982346,
-  "sha256": "7786456b65462807bf82f8e123cbe44ddf9b0ec8af868e663617b9f4dc4f969d"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1992417,
+  "sha256": "2010237588b9877c0b92c3e86ec5e182a941ae4bcd044d459ae59aafaab915c7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_26.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1649357,
-  "sha256": "dd89129e10963d6be48b420e0a694ed5ce05c95b96e978ede23d70c8e10dbeb5"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1651611,
+  "sha256": "257dbb486548f04c1840bb23ec28e227701dce21d6582fd7185ab5e69d8ec134"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_27.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1378957,
-  "sha256": "ada0ffaeaa57cc51d7d9bf91ade7d73ce86183af5420af4001a0995732ac8119"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1379029,
+  "sha256": "2d818fadc683d2d632e522a74e7f6cac37b0da3566487dc6b229ae41d74a19dc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_28.adt": {
   "owner": "landscape",
@@ -2497,15 +2059,27 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_29.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1421800,
-  "sha256": "cce47846aef34c17aa4c0716227f6a00cdde2381c471b475849662e6356ed611"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1422296,
+  "sha256": "8762d3013b59fcd8f755b37ed127673e6b4e1e44f5f700641dbaf8f4b6bc4ffd"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_30.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1656077,
-  "sha256": "b0248b3e23732d4f8bd35b305a79b9f7c4bfbdfb394f106c162e79b445291af5"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1657125,
+  "sha256": "d9b8f24efa927975e3389c059a9341628158fcc3390f88a3bd9a61243db5f352"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_40_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1545950,
+  "sha256": "668c5b8fda211a09e27c599e8100d4e938cdf8aff16e946dde7b9165f46196a9"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_40_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1480590,
+  "sha256": "b90345b52a5b9b5f87808e043ca3cf9c9c0a148f27610a8ca2bea4168f011d86"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_40.adt": {
   "owner": "landscape",
@@ -2539,9 +2113,9 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_22.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1633002,
-  "sha256": "3ebeb64554afa59506c6f520938b1373df05a1f33792d9156c8f7e68a5632a98"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1633006,
+  "sha256": "80aaacf49e19f8c6c699114e963a306f02ff50af4f1ae79a9aa614257afa8f17"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_23.adt": {
   "owner": "landscape",
@@ -2551,27 +2125,27 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_24.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1853330,
-  "sha256": "9651f0b5054a43e00f13a55aa736e93866cb6dde9a405b14051e791e2fa62c38"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1853346,
+  "sha256": "0ca806cc77e67c8ae862af19fcad3eb3407f28854ab559edcaf3e9c6af7bc48b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_25.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1999268,
-  "sha256": "1ac26067ee80ca732f6d4c16ce4910d32f1b1966fedc55141e05a18098381b7c"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1999320,
+  "sha256": "b204cc9dc097c5534bd1a748ba070e53aac334446483d19d34553512ad5d6221"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_26.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1785081,
-  "sha256": "d3231fc321b8b7b93a473d4e948b2ca5728720b25e0d331cb5158c7ac6e10f04"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1785105,
+  "sha256": "746ab8ecb66c70b8d93188fea48c1e899d439fe25a5d114261b44872c76ac61b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_27.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1364786,
-  "sha256": "753760f67e49d0a45641778ab85fe611086d8133b886929ae468cffdc2f1b69a"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1507286,
+  "sha256": "1e0fabd40e73a831369677a52dba34ae4ffb78c95b5fc64522fef04e4967a689"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_28.adt": {
   "owner": "landscape",
@@ -2581,15 +2155,21 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_29.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1708025,
-  "sha256": "a7705960f29064b3db2a6a3fadc29c3c13b521b59343c26a42cbb0790f716071"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1708413,
+  "sha256": "83c9d606c7902e872fd2605c0aaf374ffa2ef2c0663dc550f43ff821b48b053f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_30.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1625417,
-  "sha256": "78d2ad0ff21428eaed75c09cfe2c026d90d76a6d1d734b1bf63c9a9e3f56aed8"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1626153,
+  "sha256": "a7fba14dbd5ad55fa8186c8f226f68d877b141fef7475a6f3c26bf0f8310aad5"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_41_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1548858,
+  "sha256": "1d1243bcb3c9fb0ecc5150a1eca289dc88fcb126fe8ee730e793ad56922b04f1"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_42_22.adt": {
   "owner": "landscape",
@@ -2605,21 +2185,597 @@
  },
  "World\\Maps\\Kalimdor\\Kalimdor_42_24.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1857111,
-  "sha256": "14162cac5fbba2b5fdbe37651dcf79f89af7a4d2bf65796780d35d20ce41fcdc"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1857415,
+  "sha256": "d28a85b03078f87bfa6c416bebecb05cab695d558c9e21e23f577d98719dd70a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_42_25.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1516589,
-  "sha256": "46e841477fe8cb362ae172ac072dc89f0fd20ec49283f5f73de3a2223473d0de"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1516685,
+  "sha256": "669a6a93bd6a207a2470b1e26f078d59037051895ad92ba3cb8e1189960910ad"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_42_26.adt": {
   "owner": "landscape",
-  "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1852973,
-  "sha256": "16ae991687ab3c2988c01dd7d8426902311f9d98df0385f47c7bfd9e12b2c369"
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1853097,
+  "sha256": "31cc865c3a5a4904e1eb537f8c68a1812cf0dad62bc1cbe2a8b647ec5acc28af"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_42_27.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1613102,
+  "sha256": "989340f4ec35416f1d4a586d0e88d2e308c8c1bb00a4f93ffcc4de3c9be1f606"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_43_24.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1765003,
+  "sha256": "e32145f8ce56d32eaac1916716fd95443a12e9201d1f2b126453e74fca42fc33"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_43_25.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1811295,
+  "sha256": "f09e5b724b4424903c00b9008d7ee633bf25fafde53c618305322afd17c2b1c0"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_43_26.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1726540,
+  "sha256": "075968df6dbc5d70b34f61dc0480fa454cfe13fd2fbba2e00b3c322535d0ea9e"
+ },
+ "World\\wmo\\Ashes\\AshesCityB.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 36608,
+  "sha256": "24a716fe2b244112e628ba80a251050535c2719eea652b80efb1008edac1acc1"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_000.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 159792,
+  "sha256": "13f68b31ff99e091c8a4f63f1ca9e4665daec88bd7d65a9bc82c2629ccac60fd"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_001.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 155212,
+  "sha256": "05e2673878d5049ccdbdc1f51cfb6912b6b6dd977828e7aa4e8954bda30ce0b4"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_002.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 101446,
+  "sha256": "3744ba6bed912a5c9b8734cafcfc33b632918b01391ee0701477a8eda69adbcd"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_003.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 1568882,
+  "sha256": "6caf09772d5f3e963f4de426a9f9969621cd3c65ce8e2a6d2efb6d92015a4fe7"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_004.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 315468,
+  "sha256": "21f64e498c718854e66e0dfa74adc1e64364af54688a4a565afc06ed9bbfc6b4"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_005.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 489476,
+  "sha256": "d1fe0249a32094eef1850b3fbd64b58f397cb8e1f93954244046e5f4ba6c0932"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_006.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 91972,
+  "sha256": "82bee735fe797710fcdd80c14b175009bb80e2d4a53fd03d43ab6a5da803aac5"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_007.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 25408,
+  "sha256": "01cf21a77a92f3182f95ea91230357530b4a5b9520e0bf9cd8b3a32a80a728bd"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_008.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 30524,
+  "sha256": "8e0bfc12ac3ee0a834b45555605a797422f10996e380772251b221cbf9286261"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_009.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 49290,
+  "sha256": "80d1032860c2332b4d3dd0e4b2f20926d775a2a92015a079754ae4faabd5e01d"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_010.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 90976,
+  "sha256": "bba4c7906228d91f2bd853e3c8f49e411b3603a433b3be18187649425d3f75ca"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_011.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 16986,
+  "sha256": "d2dc1b6d224bc8b9042d3f3be2064b207297ebae272af948b92de864bee0df2a"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_012.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 23816,
+  "sha256": "bbeba88b897c994ccc0067671c6674ae4f0abac48db92c85a8d4125fe888449b"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_013.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 45756,
+  "sha256": "2ff0050ddf33297d0a7a4ec169cd16123ed8108ca28bbc88fa20f99aede8fcb5"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_014.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 56358,
+  "sha256": "e258d0d3899a90db25315ee3ae0ea738e389e7be8dd1c2d7ef0f2248e012150e"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_015.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 395198,
+  "sha256": "f5ca5c117ad1968c64b78600e303b46bc6df93cb695677c901299629644d1115"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_016.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 260128,
+  "sha256": "356d0ab26d27ddfb3424948891dae4856be463f4ea75f1dfc1b704a3544e3548"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_017.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 736818,
+  "sha256": "e04afe1dbce75fcf795c00ef878a80c6b00d2d2011a298b44fdcdbe44c55d7c2"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_018.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 34726,
+  "sha256": "8157a0209aaa605814690efac784cabaf62bd58a8e721b536fe43ddebc58bb24"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_019.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 74734,
+  "sha256": "74ed22ac0d9ff5cdceb09a2f1855f91adc330fad9bc4489e9d3adda3b792e546"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_020.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 90008,
+  "sha256": "46edc346c9d0e456c48085882e47ed31c90c2bab62ce012588c05371565e14af"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_021.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 231338,
+  "sha256": "878abc013a0ea6d9604e63236b7720a4013a40bb41172eba6fc52c7b985aac98"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_022.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 1089462,
+  "sha256": "7fb0aec20bc1799485642eba38d2c919222f4e53cc56fdb1c738f2dbd1c22c74"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_023.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 414502,
+  "sha256": "f3a9bbd159a23d496ffa79139f8794bd64c3f480c794077314c4183bcd94a49d"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_024.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 77364,
+  "sha256": "56129a9bcf500fa1b02f13af18715b106137577ab01bea966287cbf30a61a68a"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_025.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 165136,
+  "sha256": "46ab1c9dc7ce2ddccf2d003737880b60a358c4f8f4708b80556ed40587e0cc0c"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_026.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 108068,
+  "sha256": "f9c1d5bfcd682e83ff006fa67961bfd378f566713a5096d55dbd30a6757e8e06"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_027.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 111694,
+  "sha256": "e26aa5b030596b3a74a78839c941cfbbca09e068812396ff8b3daead77b4dc9f"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_028.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 164276,
+  "sha256": "44a5ad0a1d35c6c78e8aa8765f7b44674a7cc1216bab0554934a5fc6c8c3ea39"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_029.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 172784,
+  "sha256": "d7ef56455f5951a61de27a2133bffd5dc5a3fcecbbbe13fc799953dc3668edba"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_030.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 106308,
+  "sha256": "b7fb20d4d436176b62917455b3090878eba795e55f545374c8cf58872370b697"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_031.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 110536,
+  "sha256": "927c26dcd3dc7fc24ab7907ffec16bfadee7138acfb6b0429a890f7347875b73"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_032.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 78484,
+  "sha256": "a026c81f92a5d36a248bf8d49292704d63b6a70e5aaecd7f4aa9362c68b6a30d"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_033.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 248970,
+  "sha256": "fe5709fae73b7a5017ff8a8c1f28ebfaaac1d47e01922737503ff2365e0a49a2"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_034.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 253500,
+  "sha256": "292cc2ddfd8ca939cb0541552a26fb008ee422c00c924110c729ee52b3a46f90"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_035.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 407694,
+  "sha256": "e0607482f3a0f3ec16423884376a89d5fc7c9214bc16ffb76e5e44640dd977c3"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_036.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 322664,
+  "sha256": "ac1883805c5a5b3b4df934ebf12de808d89eac15767e66a0c6a068190c3503a9"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_037.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 146608,
+  "sha256": "84df1f642c74a724854fd3dfaf30b0693c9cc50b5180bff5cf16990ebb103e07"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_038.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 252492,
+  "sha256": "1fb9e9ff6ebe8921144e9b9cb4d96fdb982419625de6e31e256d43ba59e7ccbc"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_039.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 84724,
+  "sha256": "d3d0548d1c4948bdd2d5990ce7460c05da3a622cbf371b45738a0840dc60b3a3"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_040.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 135868,
+  "sha256": "0818ef565ada90e5040656554b4f689e5c7b55ac63cf315ce1fed3b6254a5b76"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_041.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 13650,
+  "sha256": "7c630516c06f285cbd5925d1e6dd060360cdafefd5a97c4bf90224f4ee769329"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_042.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 125292,
+  "sha256": "e20896d7cf55af7d38dc36885c8264e6fae6be789808631ea5c5478f7ec33cbd"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_043.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 20524,
+  "sha256": "2300304ac44e4c19366b83418fadb259e617a633380f29d0f8ea45e3a94b1a39"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_044.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 129132,
+  "sha256": "c006a31f679a0f44877c3443b9e4d4e79fed4c69f79a4a79cf3ba5250b121474"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_045.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 100660,
+  "sha256": "a9ddba959dd8592690a0afef9b3e7569e2ff9b2044bd9965f370791202812eb2"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_046.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 22942,
+  "sha256": "370564bbbf82274c446ab5546882003add11621185b981327a048f5ecb36aef9"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_047.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 16588,
+  "sha256": "0e087f50084f1f162eee91d3bd9e09f55ebcd26c9184597e6b69962a5447e3a5"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_048.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 552602,
+  "sha256": "b3dc60013c093416606687d864a8e18961d336f99f37b1050b0266c6b7fc314f"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_049.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 214136,
+  "sha256": "f256bcb1635251fdfa1c2e5e5cb97dcecacd0fea439251be7e157b0d8ac29c93"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_050.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 77008,
+  "sha256": "cc5c866392b2c5be72d216a20d05b2ecc54f2a7eb3f5a9b56e1b5b549331a82d"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_051.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 95636,
+  "sha256": "bbce7ac377401c15343f59ef88270474b83b70a39ff1b8910d91c77945268ac8"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_052.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 55932,
+  "sha256": "c57e5f3aa441c81992d7b438633e4b506b8cce1b8f690a5b2757ac779b902915"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_053.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 58452,
+  "sha256": "5813a21bc37e72674c667b3469265e96689eedf6a3cd6527ab007ad1bbf05c04"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_054.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 60412,
+  "sha256": "ee20c0ef173c4a77c61a1b9f71dfdc5a7c80b12fb879d20fff0ef413d8bbf78e"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_055.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 179814,
+  "sha256": "563f372963464aa51dbdd90b851c8c5c2705c137826be7308cfc9b0901600b92"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_056.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 76502,
+  "sha256": "fba9a91b62f030d7bc3b93f73fe98fc2f8b3f8607b9180c02ad965076d86c520"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_057.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 30136,
+  "sha256": "8bb3b5c6d275c2cf9a23605b57e2ed853a06f6d29e432e75afa16c612679f6a4"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_058.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 23718,
+  "sha256": "92b6d7ce524bff52ffc8225c183e2c298c6e7057597acb50a00cbe73a1749894"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_059.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 22334,
+  "sha256": "0a0617b7ac6b06794f4004e39a7895e3d537bc909862a06ea4ef9ac035c93cde"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_060.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 95256,
+  "sha256": "217503ea101ea8a53cb5a99d5cdf7d2a460b4c9ef480b6e94be5fffe1e9f3742"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_061.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 92368,
+  "sha256": "daf417ba058682c791ee741d21797653a5a0357289071c785bbfd8ee4afc80c6"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_062.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 44272,
+  "sha256": "404b15962c9490e0933d3d715b57a13b261584b4b55301b8319865198b02103f"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_063.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 415876,
+  "sha256": "592f8bb0a7a011e907c3be35cecb2cc8d643325e254f44d1a10fca132d6c8d73"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_064.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 329186,
+  "sha256": "d3c9ca8f42ccfaa5580accca1674021135ced982c9bc4d36cc1228f92908d085"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_065.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 1300298,
+  "sha256": "5e068629386e350e308ca93cb7316e0367690a6e74b9e5ada78daf78749ab388"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_066.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 112782,
+  "sha256": "ad37bb512371782b5d78451a9b9afa4cb6aacd5c3019a347484389d475b31eb6"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_067.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 241484,
+  "sha256": "43f81614d7ca6b4a9d5b2cfcf9c881027d89beddc5abecd3b9231a9a5b7b2da6"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_068.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 83194,
+  "sha256": "39fad639166b7a2016b423e2fd1b4771cacca24c23a401756ecb1a114821bd83"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_069.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 499780,
+  "sha256": "cb7e331e34c57d1b94c1e7c8edbe2977b233b3cd48ad9a45972c96a878e39602"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_070.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 1321088,
+  "sha256": "5f6916868c7dd183fccd476baa65a75037cf9ef81ff7191ccb33c37c3195f84b"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_071.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 1094156,
+  "sha256": "976302c362aa8a021c494a99223d721d8c0021d5797410f01020b179c1871fc8"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_072.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 987224,
+  "sha256": "73c3d8270ac083f330fa11ac8198fd2e1b865e2f053cc90ae06da559e05e711d"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_073.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 354720,
+  "sha256": "d757e25aaea67b1c85ab29dcf5625a25fe6576b345ea0495eb21c64ae7f223da"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_074.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 137770,
+  "sha256": "664140438ea64bf8f360436696c89246228a7801a921910d16a6441eff452ec4"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_075.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 105848,
+  "sha256": "44fa74df3298ec9721c37d5601f397dcede8736f5269b342f6ed3ac78c848715"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_076.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 8692,
+  "sha256": "c632ef6674f5f01aecd72763156b885e5a1efc80552023f8f6b1535a26779198"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_077.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 27034,
+  "sha256": "e299f0520f7adfab296412371b44397b5c5183a771239564a87a1a74c1e90c40"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_078.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 181464,
+  "sha256": "ec91a7b77bddfd652322b9cbc85fda688ee1d86a9551ca6abfa072f830d17a47"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_079.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 2192,
+  "sha256": "e9a82b3dc3c4215671a02746a05d9bb8302fb636e1752e7883e5978f0d857e17"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_080.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 2192,
+  "sha256": "fae57904cefbe760137b1566c97250867fa2f987da615f427aa4159122bacda5"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_081.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 2192,
+  "sha256": "400acd9687407c9dbe95432e3918eaaea9b3c559c119fbc890d4cf9a6a4febba"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_082.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 20304,
+  "sha256": "708e624ad88923ea1abeea137619f009fe00cb7420fa4a92735874fc7f50377c"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_083.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 88524,
+  "sha256": "ffc0fea0f45d019e29a72ce2287895bc7f8e052da14d89fa74a99d7259afc587"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_084.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 104444,
+  "sha256": "304da14d1e401f7175b98562b871d5fa2d33cd972df429d9c35870724d5bcb45"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_085.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 18474,
+  "sha256": "b41f2f89040dc6797e3f4449ff7e7d0e0c88a37cf7e8459e5f2d130321e307e0"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_086.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 822022,
+  "sha256": "b26b37bbe4c99eca2a788d4b596e23bd18ad2e24eea135a0542f51797aa95028"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_087.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 318562,
+  "sha256": "b10f4460eca97a47d76163bc94350e856e7103a68e04e07c951b2d9289e60fb8"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_088.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 1157838,
+  "sha256": "c50534ac2fd950da99d79d98bd3651128dd436c0980011338df454754ff61bde"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_089.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 201824,
+  "sha256": "f5791dc501fbb28e6bbf785ef3b52e225402d237f9fe62763502b28fa91a50a4"
+ },
+ "World\\wmo\\Ashes\\AshesCityB_090.wmo": {
+  "owner": "ashes-of-lordaeron",
+  "origin": "Blizzard's Dalaran, made smaller by a tool of the campaign",
+  "size": 212618,
+  "sha256": "bfeb4983c1086c161431603531c2ee5d411a672be19ff99e1479f11a699593ec"
  },
  "creature\\fireelemental\\ember.blp": {
   "owner": "landscape",

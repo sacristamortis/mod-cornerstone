@@ -1,4 +1,4 @@
--- Cornerstone (mod-cornerstone) 1.0.0 - the server's half of the client patch
+-- Cornerstone (mod-cornerstone) 1.1.0 - the server's half of the client patch
 -- Applied by the AzerothCore database updater. Safe to run again: the core empties its own numbers and writes them anew.
 
 DELETE FROM `spell_dbc` WHERE `ID` BETWEEN 110100 AND 110199;
@@ -141,6 +141,23 @@ INSERT INTO `gameobjectdisplayinfo_dbc` (`ID`,`ModelName`,`Sound_1`,`Sound_2`,`S
 ('9707','World\\Azeroth\\BurningSteppes\\PassiveDoodads\\Trees\\AshTree02.mdx','0','0','0','0','0','0','0','0','0','0','-6.0','-6.0','0.0','6.0','6.0','18.0','0'),
 ('9708','World\\Lordaeron\\TirisfalGlade\\PassiveDoodads\\Trees\\TirisfallFallenTree03.mdx','0','0','0','0','0','0','0','0','0','0','-9.0','-9.0','-2.0','9.0','9.0','7.0','0'),
 ('9709','World\\Azeroth\\Duskwood\\Buildings\\GypsyWagon\\GypsyWagon.mdx','0','0','0','0','0','0','0','0','0','0','-6.0','-6.0','0.0','6.0','6.0','7.0','0'),
+('9667','creature\\portal\\portalbluearcane.mdx','0','0','0','0','0','0','0','0','0','0','-3.0','-3.0','0.0','3.0','3.0','6.0','0'),
+('9668','world\\generic\\nightelf\\passive doodads\\furniture\\elvenstonetable01.mdx','0','0','0','0','0','0','0','0','0','0','-0.93','-0.93','-0.01','0.92','0.92','1.84','0'),
+('9669','world\\generic\\nightelf\\passive doodads\\gazibos\\kalidargazibo.mdx','0','0','0','0','0','0','0','0','0','0','-5.47','-5.46','-0.38','5.79','5.92','20.0','0'),
+('9670','world\\generic\\nightelf\\passive doodads\\glaivethrower\\nightelfglaivethrower_doodad01.mdx','0','0','0','0','0','0','0','0','0','0','-5.73','-4.44','0.0','5.86','4.8','5.47','0'),
+('9671','world\\generic\\nightelf\\passive doodads\\pottery\\elvenpottery03.mdx','0','0','0','0','0','0','0','0','0','0','-1.14','-1.16','-0.03','1.17','1.15','0.72','0'),
+('9672','world\\generic\\nightelf\\passive doodads\\pottery\\elvenpottery04.mdx','0','0','0','0','0','0','0','0','0','0','-0.67','-0.71','0.0','0.74','0.69','2.36','0'),
+('9673','world\\generic\\nightelf\\passive doodads\\ruins\\azrelfruin01.mdx','0','0','0','0','0','0','0','0','0','0','-12.14','-11.02','-0.26','8.81','12.67','29.94','0'),
+('9674','world\\generic\\nightelf\\passive doodads\\ruins\\azrelfruin08.mdx','0','0','0','0','0','0','0','0','0','0','-9.45','-2.97','-0.43','8.91','3.46','21.32','0'),
+('9675','world\\generic\\nightelf\\passive doodads\\ruins\\azrelfruin10.mdx','0','0','0','0','0','0','0','0','0','0','-9.22','-0.73','-0.21','8.67','1.7','8.46','0'),
+('9676','world\\generic\\nightelf\\passive doodads\\statues\\statuenepriestess.mdx','0','0','0','0','0','0','0','0','0','0','-3.0','-3.0','0.0','3.0','3.0','6.0','0'),
+('9677','world\\generic\\nightelf\\passive doodads\\wagons\\nightelfcart.mdx','0','0','0','0','0','0','0','0','0','0','-1.06','-2.44','-0.01','1.25','2.43','3.73','0'),
+('9678','world\\generic\\nightelf\\passive doodads\\wagons\\nightelfwagon.mdx','0','0','0','0','0','0','0','0','0','0','-2.51','-4.64','-0.06','2.3','4.46','4.92','0'),
+('9679','world\\wmo\\kalimdor\\buildings\\classicalelfruins\\azrclassicalelfruin01.wmo','0','0','0','0','0','0','0','0','0','0','-15.96','-16.68','-1.25','17.66','18.25','35.13','0'),
+('9680','world\\wmo\\kalimdor\\buildings\\classicalelfruins\\azrclassicalelfruin05.wmo','0','0','0','0','0','0','0','0','0','0','-20.16','-16.06','-1.98','22.13','16.31','36.51','0'),
+('9681','world\\wmo\\kalimdor\\buildings\\nightelfguardtower\\dsnightelfguardtower.wmo','0','0','0','0','0','0','0','0','0','0','-21.85','-17.51','-0.65','18.71','17.5','66.67','0'),
+('9682','world\\wmo\\kalimdor\\buildings\\nightelfguardtower\\nightelfpvpguardtower.wmo','0','0','0','0','0','0','0','0','0','0','-34.21','-18.92','-1.42','19.39','18.64','72.58','0'),
+('9683','world\\expansion01\\doodads\\generic\\bloodelf\\crate\\be_crate01.mdx','0','0','0','0','0','0','0','0','0','0','-0.67','-0.95','-0.01','0.67','0.95','0.38','0'),
 ('9660','WORLD\\EXPANSION01\\DOODADS\\GENERIC\\BLOODELF\\PILLOWS\\BE_PILLOW_01.mdx','0','0','0','0','0','0','0','0','0','0','0.0','0.0','0.0','0.0','0.0','0.0','0'),
 ('9661','WORLD\\EXPANSION01\\DOODADS\\GENERIC\\BLOODELF\\PLANTERS\\BE_PLANTER_SHORT_01.mdx','0','0','0','0','0','0','0','0','0','0','0.0','0.0','0.0','0.0','0.0','0.0','0'),
 ('9662','WORLD\\EXPANSION01\\DOODADS\\GENERIC\\BLOODELF\\TENTS\\BE_TENT01.mdx','0','0','0','0','0','0','0','0','0','0','0.0','0.0','0.0','0.0','0.0','0.0','0'),

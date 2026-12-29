@@ -1,4 +1,4 @@
--- Cornerstone 1.0.0: takes the core's rows out of the world database.
+-- Cornerstone 1.1.0: takes the core's rows out of the world database.
 -- Only when no mod that needs the core is installed any more. Stop the server first, remove the module, build again, then run this.
 
 START TRANSACTION;

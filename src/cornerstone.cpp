@@ -20,7 +20,7 @@
 #include <vector>
 namespace
 {
-constexpr uint32 Needed = 10000;                            // the rows this code was made with (1.0.0)
+constexpr uint32 Needed = 10100;                            // the rows this code was made with (1.1.0)
 constexpr uint32 Acherus = 9690000, AcherusLook = 9706;     // gameobject_template of the core, GameObjectDisplayInfo of the patch
 constexpr float X = 2460.4f, Y = -5593.6f, Z = 352.45f, Facing = 0.5934f;
 constexpr float Sight = 2400.0f, Lost = 2500.0f;            // more than the client draws, so it never pops up
