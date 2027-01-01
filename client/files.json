@@ -165,7 +165,7 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 798234,
-  "sha256": "0d33bda763150d7da56a0fc6e8cfead2abc92fbcbdf78f222e058999c180c2de"
+  "sha256": "668ea7ad0042147d7b4282585f1fe29c89a3580272465e85fbc832b8e3ba0fd4"
  },
  "World\\Maps\\Azeroth\\Azeroth_28_27.adt": {
   "owner": "landscape",
@@ -182,26 +182,26 @@
  "World\\Maps\\Azeroth\\Azeroth_28_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1662192,
-  "sha256": "74319cc2133ca8390ffb57160e498c3bf4b2458c0ddc8e4bec04961aaedf6ea1"
+  "size": 1662188,
+  "sha256": "266b72e58cdab6010d86dc106865bd1c7b819e982540061a5aa8e92102330efb"
  },
  "World\\Maps\\Azeroth\\Azeroth_28_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1692264,
-  "sha256": "0f88d9984ade4573085bbd5e83d67f513f7ce0e490e684c646ca17362b4d924c"
+  "size": 1692452,
+  "sha256": "500b16da054312f646ce2636ff5580664ee2bb3ece67b806ff78e416a8d73a49"
  },
  "World\\Maps\\Azeroth\\Azeroth_28_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1547423,
-  "sha256": "ae1e4c02d17e26ef2c76de4c5b98900c425e9ad832e5e49c08c4d0d3ed82bd71"
+  "size": 1547707,
+  "sha256": "e7dd693d8619b7002b70b192d847f0830b5392681443fd98f5f2b81387b6ae14"
  },
  "World\\Maps\\Azeroth\\Azeroth_28_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1282569,
-  "sha256": "749dba54395c388dc9a1bdfa40bf410226d303a3b4bdd3c1f2453ef4b3d21fe6"
+  "size": 1282785,
+  "sha256": "1045af924a25c2c7435b750a311ad74984c56d3b0c2d378b5af224419aad09e1"
  },
  "World\\Maps\\Azeroth\\Azeroth_29_26.adt": {
   "owner": "landscape",
@@ -212,20 +212,20 @@
  "World\\Maps\\Azeroth\\Azeroth_29_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1612141,
-  "sha256": "31dea80bd858701abde9fd567fbfcabf324cb9d168500320cd7757ce5ee6d53d"
+  "size": 1613069,
+  "sha256": "98953854a7804b2541ee8c7586ee07b9407d6a627fe6b2ece73407a5ee476266"
  },
  "World\\Maps\\Azeroth\\Azeroth_29_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1474717,
-  "sha256": "a4aed3e3f782f9abc3da42a2f51615828b87b8b47eb2953946ef6c9e5ae229db"
+  "size": 1475017,
+  "sha256": "f3d93a692c9e6263e7d3e8d3b5ab5f5ea646e880baaff34cde2c03845b3c0fb1"
  },
  "World\\Maps\\Azeroth\\Azeroth_29_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1388922,
-  "sha256": "b0dec5a7e03cac16260271dcc7b6a61d179d10fd6076eb1709a6c94ec628b6c2"
+  "size": 1389046,
+  "sha256": "ce05a4a94dd02321c1dd8e0a06e56a6e0dbf92810c3603e9360ef41dc6f161fa"
  },
  "World\\Maps\\Azeroth\\Azeroth_29_34.adt": {
   "owner": "landscape",
@@ -242,14 +242,14 @@
  "World\\Maps\\Azeroth\\Azeroth_30_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1459898,
-  "sha256": "afef76d208aa342c4c6c2ae12ed8825b8f27ab1ea510145b747e0224ac8b555e"
+  "size": 1459890,
+  "sha256": "f1fb8b42ddef1ea7d299fdf0cf08694d2b81633a645172166563c9c4e12e35e9"
  },
  "World\\Maps\\Azeroth\\Azeroth_30_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1556195,
-  "sha256": "0d30f96622afd19027046a7d4ac5785253906a5d4fc27aac601a4735b5d1d751"
+  "size": 1556207,
+  "sha256": "d0d9488acdc6cf4dfe454bff2c6a40a1f16555deca9667c4c09540000d4b4388"
  },
  "World\\Maps\\Azeroth\\Azeroth_30_33.adt": {
   "owner": "landscape",
@@ -273,7 +273,7 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1879410,
-  "sha256": "d87fb1996d0b8d61a5477c50fcfacd118cf549ffa3b17d9b5e1aa15a01fd3e44"
+  "sha256": "c4b4d5c0de58718d6e9ef07c79c2c491bcffadbff7c0ef8f266b70cf67dc02c0"
  },
  "World\\Maps\\Azeroth\\Azeroth_31_32.adt": {
   "owner": "landscape",
@@ -293,6 +293,18 @@
   "size": 1301665,
   "sha256": "622e34c40e86c20ddfa5d72cee293c52935d051bdcecc0402ca7c6082ed94d98"
  },
+ "World\\Maps\\Azeroth\\Azeroth_31_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1535805,
+  "sha256": "0e0f22c905dbdd69c5411fffc336979a7a1bf58890087fa6f6217579c2130c52"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_31_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 617251,
+  "sha256": "acd59bf979e1ee81d0cfe35dad28d345dfe46fbd5c1abda7350bb00ff3e08237"
+ },
  "World\\Maps\\Azeroth\\Azeroth_32_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
@@ -308,20 +320,32 @@
  "World\\Maps\\Azeroth\\Azeroth_32_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1572574,
-  "sha256": "9132365e5b69000a8a81757ff13d5d85c2b2eb8b472d936ff2b9e7e3351862ce"
+  "size": 1572654,
+  "sha256": "e17dbef9cbc4a91bf070f24d5ed25702c99a98a0a935708c6429d024523a0dc9"
  },
  "World\\Maps\\Azeroth\\Azeroth_32_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1921887,
-  "sha256": "804007fee3890362b95d7b906f8eb17b8ac63070b99521850c20b7235340ff04"
+  "sha256": "46e3ca0e0daa2e681d6d1f8db7382e080f141b648f5c7ff585fdd865c2d1fd4b"
  },
  "World\\Maps\\Azeroth\\Azeroth_32_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1793936,
   "sha256": "5014b52277cb4aba6bb89952208d70e48094e95c20b32eaa2655da2f51a10780"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_32_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1314938,
+  "sha256": "3c68c5c1ac45bf4a4682873c447ce4fe6a529747e485ea8ca3b715558f508d76"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_32_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 354688,
+  "sha256": "67de1aa19ca2b05d71a5be9a8a7dbb7b351aefbdc35e67aa241ff3fc2f6b3af3"
  },
  "World\\Maps\\Azeroth\\Azeroth_33_25.adt": {
   "owner": "landscape",
@@ -344,14 +368,14 @@
  "World\\Maps\\Azeroth\\Azeroth_33_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1728645,
-  "sha256": "03062837f08b30285d6f8443d67fdb61e0b76a1950fe17f0f21727e45b9219e7"
+  "size": 1728869,
+  "sha256": "a87ef536cd191c53997f82b70fe6328dffec9afdcb4c8cc6bc4e89eb62c89e16"
  },
  "World\\Maps\\Azeroth\\Azeroth_33_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1577230,
-  "sha256": "61eebdce37498b2592f51d13a34cb28e6090bac7347a37cb740e8774ff9a023d"
+  "size": 1577458,
+  "sha256": "e612929c9477c692eb9f6621430b58d9fad237d09ed18abd8677a3e0e2ae59de"
  },
  "World\\Maps\\Azeroth\\Azeroth_33_30.adt": {
   "owner": "landscape",
@@ -362,20 +386,62 @@
  "World\\Maps\\Azeroth\\Azeroth_33_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1932255,
-  "sha256": "88aae1e3b4b07e18d8b5c5180dba4d57f268030d38a4313ed853749558677b52"
+  "size": 1932295,
+  "sha256": "e52a324c1c7f6f28516d96f78685ddb0e96a07af510ae7af352f6d21e97d2944"
  },
  "World\\Maps\\Azeroth\\Azeroth_33_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1914604,
-  "sha256": "a64cad8292365354c3324cc78eef128d490b81f23d44cf1f22be4931f7ec18d6"
+  "size": 1914508,
+  "sha256": "69bb7a0448efba6964bbf33dc245ca4879ed008bedb667f0dd634970c6f39369"
  },
  "World\\Maps\\Azeroth\\Azeroth_33_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1851933,
-  "sha256": "7d006ce3b5b9a55b4da938931509ba94627ed877c0d2ba729a63c3491f69dda9"
+  "size": 1852005,
+  "sha256": "74df4163a0761a58867f6dcf83e172a3545a4c83e1009e5b79e5473bfaae7e9c"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_33_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1535800,
+  "sha256": "295ce6e093a2d36303fa086e9ee47925e81dcbff9fdea3bee15921ec9c44b112"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_33_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1194983,
+  "sha256": "3af1b8759cb7dac97d075e100c1aac0eef23a130cd2bade88ba82979e2a79683"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_33_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1141612,
+  "sha256": "42dbdac15c1a27411c36694c5ebdaff358724f922d05296046c287d7b8bd05fa"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_33_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1385371,
+  "sha256": "c55ac6b1ed7d5da4284768a0b849405aac709d8634b4ec35fda35f75eeeb91f3"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_33_48.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1585820,
+  "sha256": "76e6ff8e2a72e9412e898f3e350cb268820e58b4305f3381a762be6caf611702"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_33_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1819864,
+  "sha256": "6a8e85c30103a3d1ca68ad427998d3adf76d74ed915e46388ff11cab7d5e9293"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_33_50.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1830322,
+  "sha256": "b425ae9a35bfe2762588dede639141bacd2654b4096db05cbc4a77b76c830f28"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_25.adt": {
   "owner": "landscape",
@@ -386,56 +452,122 @@
  "World\\Maps\\Azeroth\\Azeroth_34_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1152664,
-  "sha256": "4d539bb9878c4e2e3211e56569ff96a4e5181d3cef58e6c37d77fda603b3d4d3"
+  "size": 1152836,
+  "sha256": "77fb2012b9af5d87e9ab6b8cb2d1d76ce5411f7413252f1f34ace5fac6077b82"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1365542,
-  "sha256": "34b21a6afaa49ce1ac4dc2a93361345822366cc910a3906dddd232e80d047fb1"
+  "size": 1365518,
+  "sha256": "05170419be40ba0ce99f979158807fcf44141254e0601887d5e9a9f78d5bf876"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1680602,
-  "sha256": "fd053031ceebde852adeb105d19f627ef4eb23d575c735fa330eda17dc8d3eb2"
+  "size": 1680410,
+  "sha256": "95eb1f9179908f190598f81a6f3118da4c470655ea72a5166a2b58ee5dc0a76b"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1843273,
-  "sha256": "77f6ea4db61e6a48dbce0d63408a614adb23dc72d1548850296e01b35e08210c"
+  "size": 1842897,
+  "sha256": "7635583594b68db1acfdf4f1cc5f7edc3b36e88a9aa0ddfb19aa44b3d538c5dd"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1734454,
-  "sha256": "c7aad0caca437ff6b312a7cd1e19a3f5143240332551d0b7b5e5764921cecff1"
+  "size": 1734734,
+  "sha256": "ec9d90125d71e0aefb099c4bd137cadd13b8d5401259f2bea37c0363269eda4c"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1723077,
-  "sha256": "ee989c0b6efaf6de573f432700dfe400d1fda5f9819c35dd5c418394f6e2a66f"
+  "size": 1723117,
+  "sha256": "b94422820ad415985c0ebef6e063b99f6c8ad05234dddaf265a90471da50e565"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1877072,
-  "sha256": "96ac274407b9eae6da7fbbfa30b03f4041818ec08f17304dd6197f31340cb0d2"
+  "size": 1877220,
+  "sha256": "4b3b3f31ae9654232f20eeaab7225ca4601e9135a8636e545726a8419460a65b"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1837923,
-  "sha256": "25856a7af0816a77e0ad94edd58c72f52e12cb54e99b339e14a76f202c614a13"
+  "size": 1838107,
+  "sha256": "986645158d183a78752cb5cb014ff84775d9cb1ee7ab2368360eb73dd8363c2b"
  },
  "World\\Maps\\Azeroth\\Azeroth_34_34.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1598900,
-  "sha256": "3675d43dc8ffbd44340f87afaef6ca7ff5a3276af366a3e68b100adf240c67eb"
+  "size": 1599020,
+  "sha256": "779c55f6e6aa3ac33ec48565de862eedfc047606cde4104a4f17b5eee24fbe95"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_35.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1267831,
+  "sha256": "f71eaf66787950cf746e1f6a2f318b2fe349937d4985f17fdbedf1069ed1c707"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1723656,
+  "sha256": "93b424428d2b533069ab9dc249a87ee144d93dd6ee5b210541c95ed51c7bc923"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1310374,
+  "sha256": "7d5c69493b6390ba99d7caf9b667d9ec889f07051fe87751e0c8c63049991579"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1654385,
+  "sha256": "b241a052a1ba8787ffd8250c99fb54a24f96da6caf03a42fa0478cc75a55b0fb"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1582268,
+  "sha256": "8b45c0bfbcf838a707389bf8a4b245f3cdb5c8c0746080e0fd1362ebd95d9ee2"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1489477,
+  "sha256": "76e2dff02107760d166b5af895e905eebd2391ea6a9293fd014e0952add1d34d"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1579444,
+  "sha256": "da5a855a57c9fae9782369e63743eb756c63da242077f33f5635db111f751a96"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_48.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1519410,
+  "sha256": "f160e4f5ac80ef2ad24e13e3e62022e9eb4369e8b566bc945b1e7ab167815c58"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1882391,
+  "sha256": "13ed1b0b90bd3fb666854ed86fa2bcfc1fe626c6ddeaace710e339ded721810b"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_50.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1953719,
+  "sha256": "ade2fdb3c53dd28fe9df3be67ad1a4b3fe7d84c0812a93beb182e5589c85ed7c"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_34_51.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1974841,
+  "sha256": "23209240b4fd2299671a0ea2a7fcde47b53a02a5e78f1d80b89d83a3822d9f05"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_25.adt": {
   "owner": "landscape",
@@ -446,32 +578,32 @@
  "World\\Maps\\Azeroth\\Azeroth_35_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1160689,
-  "sha256": "6de6082a4251c73c1fd80336d5a5167922aa9549bbae0001f6af243b9862ee33"
+  "size": 1160941,
+  "sha256": "1842a87cf270511058f700238790d92a37fd5cea567db0553bf6b4ccb8e1db47"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1722063,
-  "sha256": "9ef49febae95c2a54561d7778ab2e63925b0acf8645654f8ba8927ed5c018c85"
+  "size": 1722055,
+  "sha256": "48654634bac2946034e7ccaae5edd4d40151aa7ecd4c202f937630e580a850f1"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1742421,
-  "sha256": "b58e95af657920c2cc53fb0bf34ac27ce0bf11a038ac6da5973893023cb099bf"
+  "size": 1743133,
+  "sha256": "c4e6472d086644f6c7aac181766fb49ff8faf6bb9538df65f323f9dc8e2e00b8"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1848058,
-  "sha256": "c77b86bdda9fa592550efbafccaa57b60908877a0bdc4c91eb0ad1ebb91ac2a5"
+  "size": 1849642,
+  "sha256": "425bf05c52ee335864099a6abc0437c7934e2be38bac3a30d8f7cbe0d0131fe8"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1593386,
-  "sha256": "693316141b133497323acae8ed6748067a1eb0651ba8ce7eebf8f0b6d756b0b9"
+  "sha256": "bd6fe9518c5c3844cd16cb697f5d53f63c792b30afc36450c5b853126c8a4a48"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_31.adt": {
   "owner": "landscape",
@@ -482,26 +614,116 @@
  "World\\Maps\\Azeroth\\Azeroth_35_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1667542,
-  "sha256": "fb565a7b9f47a4ea9c8c7fc99d62f57eecd72c555deffbb36b11f6ea7e4d1c8b"
+  "size": 1671670,
+  "sha256": "f5eabe2410978335b7e4235680f49e21b5a128919e29f59dedaa970c0760e1b2"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1775064,
-  "sha256": "438fb97c03a540694025c1faa9dbe7809328d14127d252749cd7e84f4327ea96"
+  "size": 1775144,
+  "sha256": "e02f44a3c418251aeb6fb8853e5ee7465681dba272a6310e31b7cbeda009dbb4"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_34.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1931682,
-  "sha256": "de6d61ca22cffb93f5e91753fc7f756b7cda0cea8c8974fbdf0ebb601ecf3867"
+  "size": 1932238,
+  "sha256": "8c2f6665efcbfc1bda420bb007788e0f00e7d2f6e4fdb4119f85ab1b45379791"
  },
  "World\\Maps\\Azeroth\\Azeroth_35_35.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1898367,
-  "sha256": "fecc5b3d03b471cbea5f4667bee4d61844358c7145aee20b8cfb1f526e9709d6"
+  "size": 1898851,
+  "sha256": "d937e3d1cb727b8dd3978982f93b49212ed4c75646c9e3dc63baaebe788b1cb5"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_36.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1677802,
+  "sha256": "bdf17508ca3f59dcd71efc39aa4bbbf9ca8f13028946fcb8241e43ec65561f5c"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_37.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2015442,
+  "sha256": "0e23e0961e6c2e1a118b119b320ff8a192cd759e840b42a586f80590beb16cb6"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1682096,
+  "sha256": "7728629e8a8cbb7707c88785717b517de9f48e1dd9501755c5b6baf2ae3808b3"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1223086,
+  "sha256": "82c78fbf4cd9011acec2025292090f34ae5c02f7318d9ba7ccb905a87cd4841c"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1477006,
+  "sha256": "a59cfe463a1294e63952b465a61ecb1fdfb6a59578eec99ddf5072cb8b0ca415"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1730221,
+  "sha256": "50a546969937d93f01c9c178ce86b0769fe91e4d6776ebb8c9d7bc3fabeadc2a"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1521039,
+  "sha256": "17501bf4f1b084ab48314e86808e272ab3098a29685d85683beac5e36d2d07ae"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_48.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1122935,
+  "sha256": "911f574af0d00c2276cd8095d2d8b5042f7b05a6f429da3461144fec8a8fb67e"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1632496,
+  "sha256": "caacf674447d3f6fffa0a2def7eddbf5c786b5239fe72098e64fb9dee19ed31c"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_50.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1713229,
+  "sha256": "cf2fd74841e4a672ca5a8934d8daae92d9732fceefdbd27ac9d8ae1d52eff29d"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_51.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1657852,
+  "sha256": "713c0eb27de6bc56818d2a3e24e864473ef31a374039c507890c9ead51c92eae"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_52.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1533448,
+  "sha256": "8e14c36a21e1733d1dfb319a598787d304b1fb707c8868f55f7d013cae3eb670"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_54.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2002272,
+  "sha256": "c47b7a2c11522f67cb851f7d67b1183760baa936cd2ff0a63f3a1208cf2343a3"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_55.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1408760,
+  "sha256": "75069574503ea943a319540721eeebe17e08eb06e3c92244400863ef946dccd9"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_35_56.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 928673,
+  "sha256": "a45e6308ca199bd075bc06897a0c723c3eb78df40c2b2d93d6bffe2ce886bdbd"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_25.adt": {
   "owner": "landscape",
@@ -518,62 +740,152 @@
  "World\\Maps\\Azeroth\\Azeroth_36_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1678580,
-  "sha256": "3550a037d6581a466f05525789eb17e000a87fd8924593b29308df2210be94c5"
+  "size": 1678540,
+  "sha256": "220b111177df042adf6b73971d45f45fc6c1aacf819b3e6c76a9e8770dedf525"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1768989,
-  "sha256": "5951c255ba5e16e4a6be59254bf5867ecbba84b3b5ab35f24559d67b3e934d79"
+  "size": 1768949,
+  "sha256": "295554ffdc86564745f88d838b03b8f8bcfe6d6ded4186c722d7cb35f1cf38df"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1754025,
-  "sha256": "cde1b0218c9374e0831cf8202a806d662555a3d4b955b23a66284cbd777c1d50"
+  "size": 1754065,
+  "sha256": "e55412d32f323fa85a6548a36336d3beecaa40a28a93b702c02ddda985b40272"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1694676,
-  "sha256": "5a66763b668a3d5d17be86a1e7e088bc7df95f385f94f6fdcc280c4e440168c8"
+  "size": 1694796,
+  "sha256": "e1cf5aa67afbdccb1c761d63e7015c2b5a5f862bd70d8ee664cb7b3469dc0798"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1753861,
-  "sha256": "ba4787ae4dbc8a9596e6bf6bae35831a3862b95f8918e344b4ccfa20e56462a3"
+  "size": 1754021,
+  "sha256": "0c426489ad179d1ea33e2c32d6648c5881cfe9ff623b7b24ec313cb8c879fa4d"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1608224,
-  "sha256": "df571f49c1a1507917da8a66e58ce7de73c55c9ba415172bc0657045e34f6dbc"
+  "size": 1630968,
+  "sha256": "072dc0e83d0e75a012764c587c3904ebb264b2179c314672bcb6e864da4676b2"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1772709,
-  "sha256": "b820cad0dacacb9e69a6d38383497b0d98965659f1936088980826df299f5b80"
+  "size": 1778941,
+  "sha256": "1f7bc91abb3e03a5fe2dff4bfac4210b5352b272c16e7dcbb6842eb2de0ad293"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_34.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1791420,
-  "sha256": "0698062c1d1fa0216ac90e68aa60c4bb58d05eff284a4392d57c3b635eb0bb0c"
+  "size": 1792096,
+  "sha256": "3fe49595b4359ace9fc0aa09b8e5396cad56ca032ddcddc0935eb6f6b73964a1"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_35.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1869685,
-  "sha256": "7184821eb3c5cd5f9b7363a0bfccefba17a82064712bdd7f9065dbd4ad194abf"
+  "size": 1870073,
+  "sha256": "08a8b843d4aaa7eb0ba6368ba6844192b3e9b6656db11d1c6326b844c2575e30"
  },
  "World\\Maps\\Azeroth\\Azeroth_36_36.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1681824,
-  "sha256": "8fd0373a1d70f6ecbd83d5ab0db9a5bb3c44b7f9cbf847b3bb92d63ca7fbf87c"
+  "size": 1681744,
+  "sha256": "c1f9c60f52b587a23c34563997603601c9c9e67e79f3b5b59003996452b88d4f"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_41.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1825744,
+  "sha256": "5dc3ef63fb7b035153fa1636466763ade68738ad149f62eba92fb36ae5370115"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1704655,
+  "sha256": "ad4a0ecca401153c10fd16d4acf054c0b619a3fd0bd9397781b4675d64422e50"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1393468,
+  "sha256": "df2ff960840480441c857468af5150ba50306eee69ca083ddfe4ee1fa71b177f"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1506954,
+  "sha256": "e2f812242ea66131c1ae4f8cef5f135586b39afaca37a615d550ad686eacb026"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1523718,
+  "sha256": "551e9049cc95547ad6e0eaa2553f8ba84468d055c968d9b4e57681f9344dba30"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1826348,
+  "sha256": "9b59e5e879af08a9014176f6243a3fa8cee023cb03242f69c9b864fecdbaac50"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1612908,
+  "sha256": "363594b00d9c6a031f1850b5357565e318b503edb0bbd72d425f2b0f5ea6eedd"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_48.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1553750,
+  "sha256": "1ae6f5480891a0db676d5fb310cdb60eb5108bd345591de985fb9bbe93791d83"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1419565,
+  "sha256": "2ef300af986e17b01d2238539157d75443d1ef92c8b7c48cd09117eb837404bf"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_50.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1475736,
+  "sha256": "2b75109fed5cc682c36160c1365e476288c2438b563e83dc7a6976731ba111fc"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_51.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1560248,
+  "sha256": "7e648f6a4cc6e77df7b5ecdd4ce5b1e08b5c63ac76b7947cf5b18493c59e5533"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_52.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1585642,
+  "sha256": "9a4890836b01cd7c6e8a76013c042846baf48ebc284173e4c010174f062a7a2f"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_54.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1471543,
+  "sha256": "79a25c3bd7bdabfd9540b1b64efae5d9d2b4d578ba7f0e28e7aeebddeb332187"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_55.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1155762,
+  "sha256": "840eeb3a5a1708a30d4d1a5eb5fbab0d4ee310b3f828b80a8a893b8ffe002539"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_36_56.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 800940,
+  "sha256": "f2ef081e78ac3af4e9a00037db052d3968110b3bc39259e98de68249f83c7459"
  },
  "World\\Maps\\Azeroth\\Azeroth_37_26.adt": {
   "owner": "landscape",
@@ -590,8 +902,14 @@
  "World\\Maps\\Azeroth\\Azeroth_37_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1900554,
-  "sha256": "724bf2ba9351b337c5ef92702c424b13a548944a9f491537571f932e8bb93a34"
+  "size": 1900602,
+  "sha256": "8307ebc85dfe2d96e1c025df10afdd87ddd2d7d52893f894d98d94d3af3e0eb8"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_29.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1695903,
+  "sha256": "669f45c5d560c1c5f7b4dcde053ab39b5b7b40917dfe35226e28611f2714e343"
  },
  "World\\Maps\\Azeroth\\Azeroth_37_30.adt": {
   "owner": "landscape",
@@ -602,32 +920,134 @@
  "World\\Maps\\Azeroth\\Azeroth_37_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1584842,
-  "sha256": "8c8fee2a9388809a90c36ad7c07589a140eb15b458e0f20566201f7b19940cb2"
+  "size": 1585102,
+  "sha256": "7564b6aa580861a6cdbc74860b03ffb3d605fec0c9e483378aab2031cc26149f"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1758060,
+  "sha256": "3a2201a69156823ee727d21f5ee09423a6f378a0b461903139bc4eef712b2a70"
  },
  "World\\Maps\\Azeroth\\Azeroth_37_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1823668,
-  "sha256": "49e92477bd965870dad4555e0b9e34128ddf1ec168e1f65a55aa504d2a947cb8"
+  "size": 1823928,
+  "sha256": "52f0fc93e441e63119fdfb3c7e319eb4746c214e7e6997992e25a7393014c7a1"
  },
  "World\\Maps\\Azeroth\\Azeroth_37_34.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1632092,
-  "sha256": "ddbf3e688cfe65c3087992bc9d467724a311669300b77eea1fac7e4c34fced51"
+  "size": 1632380,
+  "sha256": "168fda72ce15e677f1627a0017eb4da79162b5803a6a06951b811fa390818cac"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_35.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1841363,
+  "sha256": "3ba68432daf621029d1ff2ebcb52f1da6ed11d6338363ded624f931e142ef168"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_40.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1679165,
+  "sha256": "d3f278bc3ba662ffa608e857be9f7caeb6e2741059fe390597c9d3148f535281"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_41.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1796117,
+  "sha256": "aef0c2666add859ecfadcea987c0d8b6fbf35035e6085a96f84d7ba34ae0f1c1"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1924425,
+  "sha256": "2dab8069463842796b1ecece3e448126c9bd2949b140312529f023336f0f31d6"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1527989,
+  "sha256": "3ce2ac469f07e09d792bec7ca340de2712c09557e03c60dcb57742f2f07abdcd"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1534980,
+  "sha256": "a55d7ba8983ba66436c5ab7282d9d026324e9137960d42bb3c71d9a3f63e5ae5"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1483322,
+  "sha256": "363023c8ee3a09f947bdd0fd415cbae8c2410dff802d23a41bd63ad2fedb4351"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1461610,
+  "sha256": "b6f36a257a4a06efa0cb4000416eaab9900d0839c0def1c22af813a080053604"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1273972,
+  "sha256": "4115fb03c0ca1f2e3f821603119e9651172c9d4c4bcbe2944b5db71e79fe45ae"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_48.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 938897,
+  "sha256": "f3a46f8c9ba933e1b4f9c67981c16db0ef7b7ea3b245856fb08e6f3967c39bb3"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1633176,
+  "sha256": "dae8908a2f802d506c1e22873389fded5fdd0e00f16b5058a1729654851a2a50"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_50.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1463239,
+  "sha256": "9004eb1448b1d497ce792a18e83e98398f54d677c82f08c619767b3f63f50c4e"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_51.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1692809,
+  "sha256": "56c034e20222a016783070b942a324abd3680ab5ff01df04b5e30d522fcf7ff2"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_52.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1812602,
+  "sha256": "eca8279a77ee6d0ebfe2a849e103fd1da0cd79014095025589122d218d1ff733"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_54.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1462833,
+  "sha256": "6f32179243f84a1c3ff8327ad3863f220411f64bf4b946e84284cd42d86bb32d"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_37_55.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1345567,
+  "sha256": "17bf51ca6ee55af7b5f940c09b14efd35579aabc048746515f25a18bb45e3817"
  },
  "World\\Maps\\Azeroth\\Azeroth_38_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1141861,
-  "sha256": "aa0b505ff661c786ff85758203fbd09c3f6ccca9c8e55196cb729494e395bec4"
+  "sha256": "6186a143d367002a37e598b606b74cfeeec8290f7557ec9479480335ee06b59c"
  },
  "World\\Maps\\Azeroth\\Azeroth_38_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1828102,
-  "sha256": "59d2c1978159518ffa74726a609be4c2888ee308d36e7cbd097af653a5d2cc92"
+  "sha256": "16c801d1099b13ca5b0b6493aaaea8cba4bcf4903d851a6b1ad6d63dfacf9c64"
  },
  "World\\Maps\\Azeroth\\Azeroth_38_27.adt": {
   "owner": "landscape",
@@ -635,11 +1055,17 @@
   "size": 1926372,
   "sha256": "0f976b0bd1023da661c99e6729750936a677bd7f65c0494245b6fad23fee0c9d"
  },
+ "World\\Maps\\Azeroth\\Azeroth_38_28.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1931602,
+  "sha256": "ccb50c774d7cc46b2a3803b378377a4b4bb3be149d1c2c95bdbf5b9afbdd22f3"
+ },
  "World\\Maps\\Azeroth\\Azeroth_38_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1716110,
-  "sha256": "712ea772c6c67880fc3f66e0a60230e7412893451dfe28b75b13e37f66704c49"
+  "size": 1716202,
+  "sha256": "1daeb1a9e0e828f6f994f77417abc50a4ceefb202c2eb85ce0707926812aae1e"
  },
  "World\\Maps\\Azeroth\\Azeroth_38_30.adt": {
   "owner": "landscape",
@@ -651,25 +1077,127 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1514366,
-  "sha256": "4495e1afd4dfa54e20bd078dde9598ee136e5d2be3e2e3a522eda8432721d65f"
+  "sha256": "3d4fe194040b57f1d8d851f59ba829c9719f4ab108075f865036f72bfd9461d7"
  },
  "World\\Maps\\Azeroth\\Azeroth_38_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1488162,
-  "sha256": "5dadeacbbea0bb269b38c153da60f32122dd16e3be3f192a853993e02fd42250"
+  "size": 1488206,
+  "sha256": "a41b22c3d2e5ee60b22bfec8b3ca9ac3311bf7fba87cbd4c966cd669e50ed8fa"
  },
  "World\\Maps\\Azeroth\\Azeroth_38_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1871692,
-  "sha256": "ccb95a2415c9c98e2d7174593a583c5a08a745906724340e31dd8c9c2577a57a"
+  "size": 1871872,
+  "sha256": "4921f6cfdde440879197de9b91a4294ef44ecddd24ab471e73324f5c1243fcf9"
  },
  "World\\Maps\\Azeroth\\Azeroth_38_34.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1734829,
-  "sha256": "90b22648765191b4c2bd57b2b59e3575ae2d995376bcf15ad131c13f5b468cfa"
+  "size": 1735425,
+  "sha256": "5c0c9997cb9aada5cd8aac9de4c7c63aa70f19154ceb27e09c172eeb10ce81bb"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_35.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1632775,
+  "sha256": "befc058c6ba84058ae2ed551dc35e8b1963ceeae6ad9176a9ea71f314cac2bfc"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_40.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1582216,
+  "sha256": "613d6a390da35d3d47cdaa1ee289b1f6f197e231af0264b1486df771b0a82cf4"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_41.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1732104,
+  "sha256": "afa1744564075c63055d4b204f78c1edd5d4d6eaaadba2a5736fb7e3ccd9ba8b"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1577930,
+  "sha256": "c16612ffc3785bd3d001d14752e53f869eb493cb644b1a7afb34f2769f3d93f6"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1622290,
+  "sha256": "ecb742060e296d7aa299bc784a467a2c6d84fade0f29ee2403217688fb505aad"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1656536,
+  "sha256": "c8131ffdb4bb6670da844b806fe7456efa16d7c16f4c2cf26b055f05427f0df8"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1437413,
+  "sha256": "da4f10cc1c52d150a648f08a5dae6eef527d6b328271cd36515edc320a989074"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 847087,
+  "sha256": "9fdbe14cb539f933a65424cfbfc7b4cba7e01eb8c5ad05f6fc049951279068ae"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 842959,
+  "sha256": "4e0a1ce7bd0f1fe9d6c7cc181181caec3b5350daa5f7449269913c605e9d9625"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_48.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 852143,
+  "sha256": "9384f56142a998edb36280770d9d58439fe304676b2f6b7572dec5c1b9bf9f9e"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1210967,
+  "sha256": "e7ac9d99ed28e91308f0fe0ce615efb834f2afd5de8d6408ca40af2451be6633"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_50.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1357635,
+  "sha256": "c550397c4bb55043ea9402716862f109b15cbecbde0240ebd7959e7d56cc688e"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_51.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1659690,
+  "sha256": "ccdf1d14ef48be7e7d2e90261f0850f3278936b4b0136f85ef599b7f96d56e4f"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_52.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1513811,
+  "sha256": "2a95ee0642eecb909669fd20db93b28db8b0c753474a4588f3e20c79e2fe1109"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_53.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1598223,
+  "sha256": "6948eaed6c6b8378b7149e5bcb5ff2f1d17b87ecc9a031988d30382e34dcefd3"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_54.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1387983,
+  "sha256": "b9864dcd8acfd75bf401278785570111494f5e2b4e816c5afadffdca08f6cab8"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_38_55.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 934339,
+  "sha256": "0b63cfe0ba3c4b65be5113e1cb3b5620e27282fe868d4ea3ec3fc485611d92c3"
  },
  "World\\Maps\\Azeroth\\Azeroth_39_29.adt": {
   "owner": "landscape",
@@ -681,31 +1209,115 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1631611,
-  "sha256": "5d0a470e33fd92cdf1abcefbdff95ebf102af5d8ffb3fcd6266ad205cc5272ee"
+  "sha256": "1e84540553f0c3b2fe16124ba50ee9632375526b382d52f818a347a0bd16cfc9"
  },
  "World\\Maps\\Azeroth\\Azeroth_39_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1532133,
-  "sha256": "44ba7afd6b1964123b34c3451e894175ff5455a9bc87f2f889e4bd8da48ff574"
+  "sha256": "a6dae05d0cb58c0837be0d9a290509d096302fde99efb51c94ef1d6b0895b25a"
  },
  "World\\Maps\\Azeroth\\Azeroth_39_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1777455,
-  "sha256": "0f8350e215e97ec7e46297c0d7d051a13fefec480f06ae5bb2ad661325ba5ccc"
+  "size": 1777839,
+  "sha256": "9d637ac54106ae46868503647f192bd3f4245e9ed6e3b8bf72844f6a806ea0a7"
  },
  "World\\Maps\\Azeroth\\Azeroth_39_33.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1319561,
-  "sha256": "8ffa9b2c5d240b895581f50ba7b78738559ad0a11cf0a196b27381f22ab1f448"
+  "size": 1319629,
+  "sha256": "bc85f6614c2946ef0dc566363cd0b131f4b8e5067240a8a5ea07fec9c868270e"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_40.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 727165,
+  "sha256": "7340d75112b3b427e200086388cb84a636b09241d43e9423ed090724704bfde9"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_41.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1703069,
+  "sha256": "d9030edf168ccc2395306593f348133207a80576e0e3ca6098fb931df4ad82e3"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1914918,
+  "sha256": "1b12d5d73adbb1d99408e9b3af0942ff1d645f895d958100efef0f600f20f752"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1515719,
+  "sha256": "cf41eb316dd44a34fd7c5b05e28bbdf2989469c858297d49937f2174ada22365"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 835322,
+  "sha256": "cef4f17cb757fbf398087d27f3570990a907cff69ef164b4e2898840add81845"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 562255,
+  "sha256": "b108b427f47489917b47d8fedb07ee80a62444eaef8bbbd0af97f0255eca3685"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 419839,
+  "sha256": "e42bf839e0cb97dbb31b420f20d1cf8b96caa04607a5c7688d7fe688c2f06a08"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_48.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 383328,
+  "sha256": "85625d937e4c6d012a45a396c11e30207c4387ada4a63e66e501858ab124195e"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 845405,
+  "sha256": "932fe4d6d1e14bbae259493f7af912fab5380850372d961604821b2a47f9dea2"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_50.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1609645,
+  "sha256": "6f9de371587b1c6c7e2468eada91ad928c2af58e808c2831abf515b3af0d0e2d"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_51.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1584992,
+  "sha256": "59dbcf96130002cd99814627626595f67f351d21a579955ae2069b945d88184e"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_52.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1516014,
+  "sha256": "c209c5a83bb3eff32a9027a0932e825b270470af0b997845b80f3936100fe996"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_53.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1294413,
+  "sha256": "0077ee81f9c95f9c582b34a7f30250fc0c985998f820f137f3228987ba870ad3"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_39_54.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 907613,
+  "sha256": "026004875a5fd8c7c3be473b58bd6548b43d4c1b19da40503a13032d283cfbcc"
  },
  "World\\Maps\\Azeroth\\Azeroth_40_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1721577,
-  "sha256": "0ff62ab2bb4c281dc4be297fd7e376033a3deab2e0d1852ae552bdb2438949e0"
+  "sha256": "9f5798a6bf0f751ed92a819e77f93e810559b80f371f57450a751450a988cbc6"
  },
  "World\\Maps\\Azeroth\\Azeroth_40_29.adt": {
   "owner": "landscape",
@@ -723,25 +1335,109 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1680603,
-  "sha256": "b0d77566e4b9554645c82ab9fb26e3bd06eb9179a64b2b3f5f6169448acc8463"
+  "sha256": "3fdbe9d14c2c6157b408108d1dc15bc4001b62b04458744646ae2cf60a27ea78"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_41.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 369915,
+  "sha256": "0b8e5367ee57651458fe59d85fa7906b08d3267dd342a02a5e9bbf90a0b244bc"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 734766,
+  "sha256": "911b53b9149eccd100ae88629ac6bcb8fcc72086c3f691f05842125af9162294"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1064879,
+  "sha256": "d3ef023b5e9ff453f8e67daa8cd6a1d2441dc8551292c17439a958628432538d"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1022473,
+  "sha256": "7d74662eee39e6abf4d996d8b0979cfc25732f6d043a9c9d3a3b5ee4fd734d74"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 481949,
+  "sha256": "040a40a3ab137cbbc60c08e409c9ff7431842d4bf9d2dfe17e0f969d7c2062fc"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 333224,
+  "sha256": "5033f9281416fbabe0d2acc8a64f8310c39c30c43f239fed19ea180d1d048761"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_48.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 661929,
+  "sha256": "b3e887fb13a0941e574d31d8759c06877db7eb8642706888364b93297eb0e00f"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1025176,
+  "sha256": "64e824855a727ef5eb37a9de5dcc00370f2cd2b6481122ca524b4aa0d5bbe136"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_50.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1669256,
+  "sha256": "c5afd9670311294be6a72c9dbf821f4c48c2a65287d0c97b171500a1ca2f78e6"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_40_51.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1582368,
+  "sha256": "ace42fdaf669b0253cf85c38706302b70483ee81b0750d4deba7ab21934f9ba5"
  },
  "World\\Maps\\Azeroth\\Azeroth_41_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1070998,
-  "sha256": "fd0f9356b5fb26d49918fe017d519d9223d81f51086b771f80c50379d2f6860f"
+  "sha256": "6b86171732a476a858ff27d78320e4747652efb748f178dde77dad8d1870ca49"
  },
  "World\\Maps\\Azeroth\\Azeroth_41_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1823233,
-  "sha256": "c48ea21d0a85091d9e7b3bf6f44bb4200b4024d434f5b20e8353181854a02568"
+  "sha256": "460d49db6bbe04f8ab4f2ca7540ae47616af077403400ffb929cd0352077bb79"
  },
  "World\\Maps\\Azeroth\\Azeroth_41_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1678061,
-  "sha256": "32c0ef3f5263f99da1548599ba0cf916f1d16211c0db4f4c3ae4a4d070cba420"
+  "sha256": "6761df1c420a705c87d08032ac15676718f63a9cdb7bc978135040d17a9b181d"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_41_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 888336,
+  "sha256": "3045567fd1562f12c617195c04d8f42aa65cf7beb071c7977a19ece1de33dbfe"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_41_43.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 499236,
+  "sha256": "569fe53bca5cb4bd7235380b05a18148dd4b2e9baa259690f93a76f7658203ec"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_41_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 422117,
+  "sha256": "891271adcec1b887c0c91aceb21589ac1fbe2c242c2c4d68156839680a1b0326"
+ },
+ "World\\Maps\\Azeroth\\Azeroth_41_49.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 855736,
+  "sha256": "09dce56fff3755a383254c8749ac400c5cbd80eb14066eadc0c13aa58a943f0e"
  },
  "World\\Maps\\Azeroth\\Azeroth_42_26.adt": {
   "owner": "landscape",
@@ -753,43 +1449,73 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1779043,
-  "sha256": "8cf6fa9f4ae6499cf5273a94a9c32f0832ead2de10d02b725392524192201655"
+  "sha256": "7bf6263142fdddc53c7e9c798fcdcff68907b10a3df729508121adcec379c22f"
  },
  "World\\Maps\\Azeroth\\Azeroth_42_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1682641,
-  "sha256": "56e97731562013abd89de400f9ba451fb07108d20e375e71d88724220c1f1702"
+  "sha256": "ba1c359f4ee9a47300a48209a201c62c1f9f4b0be2e10d953492aeb0593692d8"
  },
  "World\\Maps\\Kalimdor\\Kalimdor.wdl": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1140772,
-  "sha256": "0793cb0ff346f4636a04e2138a61eedbc74796931e89c1354de2e7a728173ef2"
+  "sha256": "f2bbc1bb7d8ae4d8b609b622043ccf357182a7c6fd20482342583b1866bb0869"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_26_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1283182,
+  "sha256": "3808b49a7b121a4bbc9153fddc594746335c2e717c62c5fd73f16008fc4df12e"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_26_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1390943,
+  "sha256": "41fa3f58524bcc442a9200b47487dca7272e2adcf36c1a80e030599b56a1b265"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_26_35.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1832435,
+  "sha256": "ca483dd22a4ee4abd37db49370dbfd9910837f41de46b40bef5b546ccd0d5536"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_26_36.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1067457,
-  "sha256": "fbf6cb0ee33ac67047d210227c623dad668ca4f3aa5f8bb9728719eeac1e03c3"
+  "size": 1076285,
+  "sha256": "fc57e87186a999118a5455ca128cebce71240a421e218a293f64def082f87bc4"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_26_37.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1731821,
-  "sha256": "ea8b099dbec6a67c4995aa83fa43cecbc2113ff9f300ea311ded09dc7075c26f"
+  "size": 1732061,
+  "sha256": "b4889242377222e6c3a77c0547581c62d5194e9c2f266100b38799a2ad53453c"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_26_38.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1802932,
+  "sha256": "63e30889cf676bf567ede58fc1bd381af4b907a3c3c8c16ec97966db92e7cda0"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_26_39.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1514865,
+  "sha256": "5e6684d4037878039e9c7d7e27056f10ce6733406e491bba5931cda0e0275e30"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 957020,
-  "sha256": "da82857118c2867599c6aa738eb6f2c0d030a12bf1010b7a939ceb4007d562bb"
+  "sha256": "a87dd02e460145895c25e393561dca36b91a0886b8e30d96e79567e2e8f15f8b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 907783,
-  "sha256": "588802016010d78eeaf66bb0df1cb61bba7cd4301bd94ce1fa1a25e8b23e80a6"
+  "sha256": "c74a97a4bb7e4ba7d1c8b07fd4d99ad8ab5b3e96aad4356cb9cd743970ee788b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_30.adt": {
   "owner": "landscape",
@@ -800,50 +1526,68 @@
  "World\\Maps\\Kalimdor\\Kalimdor_27_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1393858,
-  "sha256": "f44cd69730b7c339883c2eec52a08222314bb92bf5321b5523b02d7f1eca0fc3"
+  "size": 1395194,
+  "sha256": "96e3705013d9b70427db6e499e3c038baaf302cc509af2c6f69957041dc8bb11"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_27_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1668224,
+  "sha256": "c435eca5fe5e816b5b5b1a7ea8dedf230b6ebaa529a13cc150d40168c5c8d2c0"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_36.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1628715,
-  "sha256": "347a74b20bb1b2bf4ae53a8de0dfddf13ac1ac7bff2aba8982d76b73ab26eb9d"
+  "size": 1629159,
+  "sha256": "70dd67d00e93959dc8fbaa9728705c7d8935c5a36e804747070449b6ecf329d7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_37.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1852546,
-  "sha256": "425b279738682c2a6ff2ca0480ccac2ace7bff7c39a4fa66acd4d0e94ed4d27e"
+  "size": 1852874,
+  "sha256": "b2722b249a44e9cec21e5f6817950b31d1c32602aa3270a6f0afaece913c50ff"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_27_38.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1961492,
+  "sha256": "3606c40966681fdab5d8b275a5e8a8874620a66aec5715a553f758ffe2b96f15"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1782352,
-  "sha256": "749b44199b1b2979621577625f12a7fe739b07b63c93f170c7846d038f9f5b83"
+  "size": 1784064,
+  "sha256": "17e7244b2f75b7717d2eb511f8d34c846fe02fc820db08aea7a7bc8726639f40"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1572925,
-  "sha256": "c21f2a6b2a524e6b0d8b77da895dbdc39700b9d3564096bb2eb345be4e07bcd7"
+  "size": 1573757,
+  "sha256": "5099f1e615cf71b7aad869de4ab655ee97d7197ea566e16d421388e789e11cf3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1295772,
-  "sha256": "e6e3e20a7a29e799702850c4d28be3e384cfaa74b3c29f07ea71902b11747662"
+  "sha256": "04a9b547b20a96c7168086d0f47bf998066a33a1bce9b6c513a8830b7526ff89"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_27_42.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1407799,
+  "sha256": "e6753966825f5bd4b5c6b5f282b56ccd84badbd2963422041a085896b11662ef"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1121520,
-  "sha256": "1d5811a6375efd5c32a75c58b465b65cdf1543a7493be0deb79afaf963d4f8b0"
+  "size": 1122948,
+  "sha256": "01f8ed1d5ea4febd0012e0b9168ffd20c56926fb24efc57733e0319f5352d0b0"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_44.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1036749,
-  "sha256": "4c9b41e08133e7c88079d2205caf54f13a94e7a1dea32d17f61ff740744f0e41"
+  "size": 1037421,
+  "sha256": "aabe6abb996bc12274680b2e3b796415c46885ad206004303a4ae40b451ae1ed"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_27_45.adt": {
   "owner": "landscape",
@@ -851,233 +1595,437 @@
   "size": 830046,
   "sha256": "0c1d10c7a3e3a1fbb86807a716a9f67cd7f7b64559116bd151bdf004f99513f5"
  },
+ "World\\Maps\\Kalimdor\\Kalimdor_28_26.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1770694,
+  "sha256": "be1cc0da808e7ded73fcbdf5094fdff10dd432be997515cd9172da1417169756"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_28_27.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1163223,
+  "sha256": "f12d5f96c3ce183c0e5b7a2e45bd5ff968e5b39b4ecb84da422d8e1c3e3a4cbe"
+ },
  "World\\Maps\\Kalimdor\\Kalimdor_28_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 817595,
-  "sha256": "f986837195fdfab733d9f08dfc248e46fe5c0d6c8f6cbc35b9f1903eb7008d6a"
+  "sha256": "eaa87040df5bc5de2ffe46497daa7a9f80e1d934d5d4ffb8e43e6fd15b6a9814"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1276700,
-  "sha256": "08f31b43085eedeb6326c8b2c45a3d793c14798ccc1258f28d6933e67d24695d"
+  "size": 1342336,
+  "sha256": "4e437cf57a76c391051399ec93909d6fa094c26f19fb5893ae5b88e189fd86d8"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1501144,
-  "sha256": "5748454f0606a71353899c8021999e193124c28c5f222fd555fa78a22683343c"
+  "size": 1501932,
+  "sha256": "292c685850b9cc9f1893260b57ddd6b6f600b8d6384107a5a406ed4d408b26de"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1647166,
-  "sha256": "02edbf534c52f8c5fab94fcfb68ebda618c287ab1d228d77589b2c675575ce7c"
+  "size": 1647390,
+  "sha256": "6db1c33266b0d553013606646346f1c67059f7b6ea9f4d55a843c3ceaf92969a"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_28_36.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1521989,
+  "sha256": "4da7999c399b8142a2bbe541694798e499e52c9b1cfc83e4afcc34d3549dd626"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_28_37.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1851696,
+  "sha256": "c47f230c274a17f89d4d8d4f342d22987f8ed49686fa9df0787dccab341dfae8"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_28_38.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1701536,
+  "sha256": "88a20d485e63a192f2ff79f5c69294474fbf6cc7d26c758c9f39fef24f04ba8f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1699894,
-  "sha256": "e1ad509b27ea8d05dd403ffd15c162914805a54b61526529050ffd088803f718"
+  "size": 1703014,
+  "sha256": "5001887ec79352bf08373a550b4f580cd0651ea6da79c147cfcbcddcdaa36cdb"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1918206,
-  "sha256": "70adee690dd57323c352a7b9fb01ae94c68afebed39ab430b5fcc78c92a21b69"
+  "size": 1919874,
+  "sha256": "96bf40654066f498fa7cf506a2864824cf799774c29fbeae42a4c1cdfb93a382"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1712729,
-  "sha256": "e14ddf1e92f3cfcbd0fefb56713fb869e3ac03d2bc676912c9ca04a0c98a4ec7"
+  "size": 1713045,
+  "sha256": "508c65e389dc7f5323f10be6908ffaae9d0fbfb11563d36e673cf8190987db91"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1556136,
-  "sha256": "fb4b56ba025b703118ca209ef84c61ffd045ea04173019dc58e7d7b593c01e7d"
+  "size": 1557656,
+  "sha256": "1275eb981bbf11fc35491882c97650b4008ff0f14e741a5fefbe5683a4c303d4"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_28_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1531951,
-  "sha256": "0d888f5eeb04a97a288681a67aa4f231fc7051cb4ee3951a2bb4f7cf8102d4fc"
+  "size": 1534007,
+  "sha256": "c507fb5aa6efe59e3a305bc3ea9d81e6ce0cb699b23707961cd841629a63ab4f"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_28_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1680243,
+  "sha256": "c3a61ddb4296de563fce911fb202e207da72a752273159d06120fdd4d43e770a"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_26.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1920357,
+  "sha256": "41d240b75b13fa83ea253af82f3598b880816bdf1d4a99ff118b675f4a1fa235"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_27.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1749313,
+  "sha256": "dd29c58342ec1abb362ad9c4b305b8fd50c1f9d9147118350ba4eacf110e2791"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_28.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1552201,
+  "sha256": "8a879804fc921a473ed9202f9e51a9d60ae85c46afc9b0839cb4930d00a81ac1"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1413951,
-  "sha256": "4d2702da3f899ab9f96c05ace982a5ffb6df4914222c7ff47b361248904e57c2"
+  "size": 1414259,
+  "sha256": "86f3d0469e14913f9776c3cf0520174a74fc3c8be2378c5ba5f92d030b38ddac"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_30.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1428882,
+  "sha256": "cdb1e4fb22c2325ac66bfed7898517ee57c4841fc2f5cd55e800055861b965cd"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1547470,
+  "sha256": "fae676087bfef5a91e18918279827ff2178d5190a7e4b2d2515d7ea7d26981c9"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1836172,
+  "sha256": "55008061e5ccd6e02d3c9e71f3232ba58f3050e1d1f6a564f75b7ac256ae4b30"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_36.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1147458,
+  "sha256": "2256ab1a2bdee8d87ff1e5320f7e69998748445383390715c718fc4c270acb71"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_37.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1601499,
+  "sha256": "ad5699d531049400143ede5e0e16233185bf4728d66bd91664e7245176ad51d6"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1121488,
-  "sha256": "4d0975aa1112eeb65302499976bcc898c148404eb768300518892f21702e3b2c"
+  "size": 1125052,
+  "sha256": "6733c9633cc7e900edee9c79e95aceb5478e7f462d895246827f516af3878e5e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1927354,
-  "sha256": "deb9a7de1e98a7f619bc35420f76ae4fa498a02ad09c361be441d35194d9ad99"
+  "size": 1929118,
+  "sha256": "4eb8a94177d7957966f4c432cac81eec5421c45765e5d91a7701ab9d65ada05f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1835439,
-  "sha256": "10618591bc648a8b3268aca479f525b56bc6c63887701487f2617ae3b8b4a550"
+  "sha256": "4a409c7723cd4798a467feffebca8eb3d84ddc399be50f6a29e6ce7de18b1c9c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1626959,
-  "sha256": "64c8e740915491edf60cf38b3ea3192486cecf93e4ea67aff2ee06f8ad582470"
+  "size": 1628347,
+  "sha256": "88177d015300ce85f7bf48db6ecb5e43a07d3b1c175f5f6325855ac62b46eb67"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_29_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1826516,
-  "sha256": "7ed6d85f27691f3dba0fe42159a2bd32e650819bde11c2e4a24d8f99318428e9"
+  "size": 1828992,
+  "sha256": "e84087efabd502a74c62dc95d5d13427f71468f2b4c86ff27d8c62c5581a4fc4"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1827661,
+  "sha256": "3e68fa83f0979ec08fa3ebbdc5f5dd207e8b48ed16182a18339516f24905dcc2"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_29_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1857083,
+  "sha256": "2f9706518218fd12e8a97a1482fc00e9dcdedc98974e8c7f89fb81aaa5bf9705"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1527840,
-  "sha256": "7844d2cd585534b0df3b07f664f4e20c2eb28927bb118ad7d69690a08163e12a"
+  "size": 1527920,
+  "sha256": "8b2b7eea3490a029c3d63adcd97fca8355890f4124400ff83e9639c629d1abfd"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1658338,
-  "sha256": "f01b974b9ec374246bf4636548f87f7dc0a3853b3af2175f6211db38aa97cea7"
+  "size": 1658650,
+  "sha256": "5086a27ad1d730affc962c58d8afb32e0173725a1d14da8986fe039173bfdb22"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_29.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1670639,
+  "sha256": "8b86cd14b832590430999698c7351a58809e4ad3578ef0e101112937dd76bd40"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_30.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1341774,
+  "sha256": "d383e82fae782ef2a9973204b71964e4424bb85aae9021af2a780bcf12a46947"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1094578,
+  "sha256": "7a185632117024c7e0b9c5aee91aa34b58144bfcfbfc9566bbdf7a7d7ca1a497"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1757942,
+  "sha256": "cc8636e9857fb98b2ce2b69add5eed706958220cc9baec543445423ba4cf1817"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_35.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1461547,
+  "sha256": "2ecb5eca6d94d40cd5547334e7bb01c0ffeedb6f0f728c46c996765f887f10c3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_36.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 961425,
-  "sha256": "3f68338fcb9e50a91dca99e02c93c5d48999a189a00863f66ffbd699c517fd4a"
+  "size": 961513,
+  "sha256": "2c03db8fddf11714f6d2edf2b9f80b1aeb066ab0a37172c5304f557c0f3ced68"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_38.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 433545,
-  "sha256": "a7dfedf98d8edead6e9ef42ea03dba10df1331e3e643fac48eafceea5baa5333"
+  "sha256": "82a00e82bdaf45ec5db57bbb35195e90d7fc6f5822a37e798a2cd605cf3ccf04"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1176314,
-  "sha256": "f42373ee9f3b3055333acb417ca8cc532d9a480be10a6bb89eb2567c389dd22e"
+  "sha256": "33c30994c1aa3b6206447ef180fa6dfba00bee7959b9871e18160e1254888e08"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1937385,
-  "sha256": "739acdd2aa43a9f7aa41305f4e91bd5566497d974d6e2b3fcb2af6ca00210b9e"
+  "sha256": "c70a316eb811c51c751f78cec827ffa33b1d607e9e455f692791831e2e42e33c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1733013,
-  "sha256": "a32156c50724c959272faead94d2dd52ea8f21098746f60b24eeb4fddc700424"
+  "sha256": "a0ddfb795991a82d4de2758ebef553c5817bc368b47e390a6713032dba80f90d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1052528,
-  "sha256": "6d89dea578bc269ac5a197b270c1db624de011b5590f620b9a27fe61a0ab8b7e"
+  "size": 1055904,
+  "sha256": "7d10d42d634dc482dcd269892b12d432cf68a4b4dc9394241a723b5ac60021d2"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_30_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1450029,
-  "sha256": "8e9cd39cf2efd2f4abe6f8827ce17b6cd38a5f77adc8a52fee2a9186fdd58e90"
+  "size": 1454493,
+  "sha256": "6fa97e5f74ee3b7faed574d8ffc706de40fdb51546e57dff4a0098e68394bd5c"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1913657,
+  "sha256": "d4c58d09423add164d875dccd2e4ba47558259e89d76dfc2f0fe327d2369585f"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1842323,
+  "sha256": "ad0aae283ac060db0bbe9e7decb6c4aab8283552f41add45e4f57efceac9cfdd"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_30_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1421556,
+  "sha256": "cd5dcceec9cd121c06dbba8d84831a765fd7360bc958c2dfb24f2e2ab2eb2916"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_20.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1752895,
+  "sha256": "69db21c1f1e13597a79d5f631eb39ddae6149f6a39c3230fc1f1019b994a88ee"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_21.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1716993,
+  "sha256": "69a307f4a785cd5b0832ab7991e9a1180f4ad84348771c7bc41dd1ae0872b4cf"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_22.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1753236,
+  "sha256": "c059b29f2fdc5c319bf55b45950b26e573bae9dedcda8ccf4dddf6eb260288dc"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_23.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1678547,
+  "sha256": "5ba3a3667b93b8365ee0072cc1207dead1128671dabb2f799a6a1a16060dd942"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_24.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1998508,
+  "sha256": "a394f0fd5702caed28ebdf3a07df5b3ffe71be3a0ac636d9b78ea61d623d73a3"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_26.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2040650,
+  "sha256": "eae9700e283592cfc3ec92c5ac93f3f8da5196612a2c2db6aac47db83236dc9b"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_27.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1966933,
+  "sha256": "03ae323bd231d3854a2823a8f0ca38604de9e954f8d0007ae9780b7a0a91cd78"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1293714,
-  "sha256": "621084037d83e5d12ad6cdee4024454d0b732af6ee2f5e8d5c3cfca5d5843680"
+  "size": 1308650,
+  "sha256": "a86fb2e0c491e8970e86980ea7f8657915100752ce4e24230afc6da3b0567926"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1601694,
-  "sha256": "f628a319a38fc6cd8846d86be5502071e7ba6199a567041122394d71ecf4f15e"
+  "size": 1602314,
+  "sha256": "0a4eed7e0a41c54e7d770478567b366f62caf006c78c87c50e1c6eaec9082388"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1422097,
-  "sha256": "609ebe336a7e72ce00269eadae86a6bd2ed851a82157059ccd7772c1c6996a47"
+  "size": 1422229,
+  "sha256": "f15034772e780cf6e2b48e72eb980e27fc36dcab97640f2ad7d1778da548fa70"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1163398,
+  "sha256": "21d0ae384bbdcced23edd1d5c30e6e5976fc92d37deaadfeace3cc8106353eb5"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 914369,
+  "sha256": "a14a3499a3c0f6a91fe2f777e01c925926c944de371787c38f589d9443979c6d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_36.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1386948,
-  "sha256": "0aa589a1d286765adf168af82f50fda3ac0110d12b7547057cc38c82fcd42a42"
+  "sha256": "d835409cef36d44acb475253f7f7ccea9c769f3663a8c52a6dea0336615c385a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_37.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1304067,
-  "sha256": "74c279e61eacf856636beba29deeff1f4bfd535cafc774db708a9aa9210e726c"
+  "sha256": "df86138dd67122bf18e62867e3688146b91626468abc64bb173f1077dd2d824a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_38.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 970316,
-  "sha256": "e06683ebb74b44b9a735c77caecbeabeb6b89bb902cab7194dba5256721b5db3"
+  "sha256": "b0589d27b5f1db061a7b001fac9ef5bdf07f9e9f9d9f06493488523583a5ecb4"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1738705,
-  "sha256": "20607233b523445dd72224bc545e9e5f067895a8d565b7600bf7638681266074"
+  "sha256": "c5f56d8d438beef1ae232c2af407b8b9289ccb174ca8605ebb609dec447d1310"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1857823,
-  "sha256": "d8173248d9643bb1bf131c9b7041382c92feb421fd16c8d4846dec1ab6e536d9"
+  "sha256": "a981c550552d006ef33b2bb1fb8cbb6bd2324045c007cd49a68840fd317018b4"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1855276,
-  "sha256": "f5f02141bbc30f72ed98263992a130de27400772660af71fa4a4465a73a9acb8"
+  "sha256": "3885cc075ccc97e0e4424a3537464a431bb1fc3315e120a18faf1c62811c60eb"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 873497,
-  "sha256": "46f926be7f1c6fef831a9ba9e622d778a235768e5d5c4ae1886f8e28fb16929f"
+  "size": 874793,
+  "sha256": "05ec811d6ad0eff8f13c8cade22bc639ae8d2dbb82a6ec88a90d3749544d5b32"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1158497,
-  "sha256": "96c190b8f6f9c66e0627b2f004aee192ee7b1bb06bab9ea938c754f8dcfa73a6"
+  "size": 1159913,
+  "sha256": "5aa146d7693d7cb63ffc2e878f0918d71f55c1aa42517821baf058d91d372551"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_31_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1799048,
+  "sha256": "e57eebecd3fe830368b9660e0d12018e9ce95b898bf533e6f71df639a85af9b1"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_45.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1575114,
-  "sha256": "9675d45ff48f2bec0c1c4ef8861f21e612e627aa525dfa253ff4fb4ced7c54b6"
+  "sha256": "173e58e85199583db3c0e4c238be4567b3112baec71c838dd0cc9030c2ee2781"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_46.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1663027,
-  "sha256": "2216501b155d916d167063b0a378917b4dd73476668ceac1f783ca77c4a301b9"
+  "size": 1663575,
+  "sha256": "133d991b95e28d45ce95702b8f7a9d4491ec8644c956db7bd9ce2ce11c84af2a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_47.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1226984,
-  "sha256": "b030171460385da6002df8a23a287310fec8905bc53453a83b82880440aafee9"
+  "size": 1227368,
+  "sha256": "46f78954fcb6deb7dc8a1ddfccdeb6f429e515dcc08d7fa29d0b19883140b589"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_31_48.adt": {
   "owner": "landscape",
@@ -1095,139 +2043,169 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1779713,
-  "sha256": "3ef1e6fe7c6bedf9a9a53ecd38b1c2ba6ca83594981dc61d3912946cefd178d0"
+  "sha256": "3f4dd89b45ade35797d33d4a1014bbc88a3a877dc25701869d7c50eb6b0e41e5"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_20.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1711873,
-  "sha256": "db94c228234ff2580b8131ed2cf81e1e89ed5eedfb8050ce4a6c116b38ccd194"
+  "size": 1712681,
+  "sha256": "a879b437f9f7a88d13677de16d27f83ae581c7398fdc74c1a1389f4972921a95"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_21.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1587916,
-  "sha256": "31b3b613bf0fdd98d5447dce18a413830bf9d63607dadfcb7e687f508355b5d6"
+  "size": 1588596,
+  "sha256": "6c3e4bf12774a844de6f3e0fa003c8dbeb11f15ad16550e182cd95693f28831b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_22.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1932079,
-  "sha256": "0ef970f3c699025190c3e4f1b56c3251621efaa696678c84721836026895ecbd"
+  "size": 1932255,
+  "sha256": "04d68d3bb95b60a9d5719a7837e9f33ec097ca63e3e1e1edc278f50316632408"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_23.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1919904,
-  "sha256": "1a4055ac9ce6a2576543f67a900b43152ea9657b7250083f3736730c19a7cc77"
+  "size": 1920180,
+  "sha256": "52bc09f37236651a0200490c34a2111f139fc7318418ee975c846c8f6d645736"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_24.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1843492,
-  "sha256": "d994ab7aa79b52f32e55b9f3e58831100c0e29f4c814c195694e46d1ca87b837"
+  "size": 1844708,
+  "sha256": "14bc56b7ca93e8ff4b821ac3be1d0a0c0c3b6874a8cfb20a995541fa2f99c093"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2008581,
-  "sha256": "3e36079474ba187d9fa4070b6e52dad9ce095bba2ff63bfc5def177307bafa16"
+  "size": 2011497,
+  "sha256": "095e8e75068d21ee126b877565117df1580da0e5760f8dd181a6e106153dc504"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2060758,
-  "sha256": "ae00233756afac5ee4821a8c860138512475e2ee6ae18c7894dbe99aa90f6404"
+  "sha256": "7a46f640186cf62ab770168242cbd15da614232c491e1552daf69ab1e3cc1380"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1827779,
-  "sha256": "3791d9c51ae4d6124b98dcfbeddf99014243b581146e7208c9a3210db671a505"
+  "size": 1828247,
+  "sha256": "84b6f5742633d4722dd9a81d9e8c99068fe47c2dbbbeaf7de176618518642823"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_32_29.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2004352,
+  "sha256": "59c3e730352f2519c588d3245f96d9de56dae0c218ee532ffa70b7ead6b30aa3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1039773,
-  "sha256": "f1af83444bd24e275217f73cb07539d36a5907103c6367e71cdc59cd96832826"
+  "size": 1039937,
+  "sha256": "ff3bdaec52cea8c18d069cbd00702911b6bcae0438ce2d8ca71bf922725d64e0"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_32_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1205780,
+  "sha256": "7596189b8144f4aaa87935b9d09444c115e4f7810d1f1d9ecb43ea3d774f63d1"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_32_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1572956,
+  "sha256": "fb2d703b63f433976ad68ca3c75e64bc808e1fcb3799367262a4408f9aaf02d7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_37.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1754559,
-  "sha256": "ad81aac6996502e754af3b770fc6497409b374e63325523b553373a6ae65648e"
+  "sha256": "9252e2ea3dde943fb4c9ba20364add130e9f261e2ad57641889290d5e476c60b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_38.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1343247,
-  "sha256": "f75f2f252ed14e1dafd9abbcbc9322d3cec13942a26762053f1889ae795e6de8"
+  "sha256": "360fa4f16799409c1487c4bdd744c321ec71a349bce8980dde2da307577a5c14"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1464514,
-  "sha256": "332394546c47558a53c69ebccdc068231291ab1601e4fadc465739f2cca1cf00"
+  "sha256": "ea25144161da11e3c19f6c282bc4576aefbd077472894f75e848ac127b75bfd1"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1799200,
-  "sha256": "3188e35bc8240e3e0cc86dc33def437785b0597bbeb771c89d9fdc415b9d85c0"
+  "sha256": "4eeede5acf313aef6173b5705ea1f3538a2c0382f51c415438a4559b4632973e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 928228,
-  "sha256": "a85c0c300b8c7a8df40d176ecbbf3f260882262f3f83fb3df4f1ec03fbe5c4a9"
+  "sha256": "9d277565e4780520c64d72f3cec0ec0b84d29ca0b03e52e2c9778c98d413966b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 396950,
-  "sha256": "d9abd3db302c7c45ff26037e47a043630a2cf897fad935a1ba482cc245567fee"
+  "size": 397206,
+  "sha256": "6e1722896edb30c49d50ef269c926c9cf46d3df0ff4fedbd19a10ab5098afe5d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1168639,
-  "sha256": "9fe8377d8b14eba21953d84fa4afd2ab5bf4b84e7e17c5a7c9a070bdd6b842dd"
+  "size": 1169923,
+  "sha256": "c0f3f94192ac9f054c0d8520baf46cf67b0b2942ab8b8dae8d64339f8336c4c3"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_32_44.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1540025,
+  "sha256": "25ee3c0947162d27d32767e57714d6ba51188717b088baff1066db1482b38247"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_45.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1557456,
-  "sha256": "947bb7bb75e724638153fd231e9ecd50efa9682e4b0c821d48f971b7689499df"
+  "size": 1557796,
+  "sha256": "61ce5602aa5d91c171251d0c79884acc130950b53755e1b4efc58d42ec1efd78"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_46.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1048121,
-  "sha256": "f0eee19e595e8ac95b51acd6b40c0fd194926f8a2965f4bca0f7d56899b51801"
+  "sha256": "8cc3c05f1e167fcbe4e8ab6cc6b35350853ba44f5068745a480542edeb98578e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_47.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 445728,
-  "sha256": "f9bd5b651ea3e9f9f88be449b355583b1b2865cdad58714a0bbd265882f02ded"
+  "sha256": "b08464c4cd2372099432ce7fb3985519d5155134e9ac42a98add5732e095ea54"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_32_48.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 318644,
-  "sha256": "397ae952940ad9652562d2bcfdb2e9dd82499a701dda75aac599a11429569d25"
+  "sha256": "d6a38536b787c0efd5c326db427052dad5a3506c3d72f2ca5709a28a8b4a376d"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_33_17.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1688351,
+  "sha256": "819ed06db88fd3a577ccfd3fadc5ff2209191e0894efee85633e7aa425102e18"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_18.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1863185,
-  "sha256": "8c86cd8f77a952dd84ea297c80c529a50d60069262852e69c4648f087785e562"
+  "size": 1863713,
+  "sha256": "ad9ec1c9026901824711bb8c50df76c427ec48587adc2c8a3c029986c01fed2d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_19.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1898105,
-  "sha256": "49e3d110f8a89fec52e8f07ec3f795811cc225c1a462ba006f0f3e92715a7a2d"
+  "size": 1898249,
+  "sha256": "cefe85cfee5b25034f8d3bb5c586d4924252d162f190611b8f06e6e216fe63fe"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_20.adt": {
   "owner": "landscape",
@@ -1238,98 +2216,116 @@
  "World\\Maps\\Kalimdor\\Kalimdor_33_21.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1946968,
-  "sha256": "dc1db92f61445a2d3edab171f00f64f385885eb082e31f0c8a45f5c680e18425"
+  "size": 1946688,
+  "sha256": "1f4716325e1b0bf1b40c1a4db164b61d64b80c894dcad71775da1ba9f07e7db7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_22.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1926592,
-  "sha256": "1592a72c3fe6bab8367db30945b1754b95bc8a04b8e751e461ef31f6aef23b48"
+  "size": 1926564,
+  "sha256": "d66f2d3b5917f227921a86981c15ec8fa57c82cc07df33954fe219fd9c81f822"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_23.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1974493,
-  "sha256": "fd703cfc937149fd2260661869b734a5071a0813c13d2cf106c1b42d5b616269"
+  "size": 1974285,
+  "sha256": "85d836c62d3fd29b01f58c851cd707cc6c5353382e23ab3fc64b6f4b0a44bff9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_24.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1962757,
-  "sha256": "cf35e15dec617ed167bc165d41dcf101cf52995dbd298c7a89d968f67c0b6218"
+  "size": 1962973,
+  "sha256": "397a290c835fe9adbe1fa2315e54bcea8fc0172a35567ede736bbcd556765384"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1579240,
-  "sha256": "abd8ae158941288409ad7adcf3f7aa97801916b2028b3f6ac145f528505c4ad8"
+  "size": 1580856,
+  "sha256": "fcd1e228be4f954b1ef1cc04725cb9a9d1490cb856f8f1086bbb5700e8a2864f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2055438,
-  "sha256": "b5dfd9dcdde1f5a6af007c5a7db646523a5b03024c19689088fcbb2dcb4b3c7c"
+  "size": 2055506,
+  "sha256": "53163789cb419c9189bb5e0d21d5dcab13ea2bdf3edff4a807e23b10ff52941d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2031087,
-  "sha256": "1ddaa4e17bcabef5bac5b5877eada2dbdb698db75eaa73018b468c0659654621"
+  "size": 2031103,
+  "sha256": "1705d30d14e92adebf760d2ed8f3761f37d8d3f32ebdcb3b4a97d3fa0a3d8b4a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1779077,
-  "sha256": "138b3068f8bac33899fd7b93b833149096ddb8d21e3dcc688dc63de5eed35fd8"
+  "size": 1779493,
+  "sha256": "01e13644606afc62a06e6200dbe32226391cc8ee6d3d5e39c8ed1a99d2473de7"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_33_29.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1057472,
+  "sha256": "6c307930ddaaf27ec103efd6fefc48871fd2080f8e93f44fa054f50241a38fa0"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_33_30.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1062862,
+  "sha256": "ee29d50387cc2a11da4a6940fb98a4a821f51c70c784d19d5aadb01055739dd7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_37.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1708131,
-  "sha256": "1b7702e5fe206aad3c0ba744bc31cf562ad2b582ffb32b8c691e099e4a46ae59"
+  "sha256": "cf7d8bb7b3a14df33b4580f334c1c26e81ad1d310aea3f32268af44f1e8339ca"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_38.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1253512,
-  "sha256": "f09e0a4b99a03f893b87e3e2b45f7907884dc74eb399794648ac98a409ba88bc"
+  "sha256": "f18764a6aa960a887393778b2c4a5ec6eec017b8096ce2b039399d8ec4fa891e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1000345,
-  "sha256": "c57331645a921cde8786e0d94d21728ffb71294325986029088f3ba590b4b8f3"
+  "sha256": "36043253fe5deeabc1ad8bd49f6f92dfc3388e29d849080fa3ca87bea7ad683c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1709319,
-  "sha256": "5e95a420d4026fcefa9529f39a78e492de83bed84b71366f27c465f47084bf66"
+  "sha256": "1f6fb424613a75b077c82f4d5ea81f62ab8739e2a1656345966b7db30308adf4"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1320523,
-  "sha256": "6c6820b06257b1a28bd5eed5271a50b6c5625a4a0520aa085d8b1a95d4d2197e"
+  "sha256": "4154052cfbb48bc1425b81a68b37a165cefc0ae7ad614693accae86cc6fae872"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 576003,
-  "sha256": "c8ac1bcd551284f226bcd3366c00716ab127325bdc1909f98651aead45cc0365"
+  "sha256": "51f8ae60e9ce014d89c72b838937e010ef35e0a600c8ba5efdd9ae1b22214b83"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1188048,
-  "sha256": "304819250ce40c6f2641a080cdeb7f04766b13be23f039fb5c36acdb09cfc034"
+  "size": 1188376,
+  "sha256": "d0296f0b6134893e3d3dea943d65bb5de511464466604630dc1d76471c770309"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_44.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2040536,
-  "sha256": "6f7ab7c88940681469d4c0f1b9974a560b86cf03daa4612b4a8a3bec9c76df84"
+  "size": 2040716,
+  "sha256": "34a5a6f3b059def752f9d37b484377b7663bdca5c41a16840664dc2cad586502"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_33_45.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 2007638,
+  "sha256": "e6ed2aa8a28ff9ad51d54850b0082da5fd02ec32da05fb1cff4be1934b0baceb"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_33_46.adt": {
   "owner": "landscape",
@@ -1341,31 +2337,37 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 842870,
-  "sha256": "f7956fd945ff5cfadd40c39b7e982d96e95db58f55d4def4c5bbfcdf2860efaa"
+  "sha256": "ac091fdb6927aab29f128916ca59ea2acb208eba4701bac9b9c5d107a2ef4502"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_34_17.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1674762,
+  "sha256": "ca3e4e252655dfa08002c49ff176447f74dcfd801baa6d026f27360df9b8987c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_18.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1845838,
-  "sha256": "a7078e512773742fa1964a6da0a1ad8ed5afcfa6d803c8891d931b77242b9446"
+  "size": 1846242,
+  "sha256": "2b4a01b58b2556da51b8082c0ed696da179950416d68341016f7338043089fb0"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_19.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1904659,
-  "sha256": "c0ed99cb3895cdb3dec64013d05d706e7972051fd4ea610fe59ba87de1d8a7a1"
+  "size": 1904947,
+  "sha256": "f6c3ddccdc0f80f132ee26f9674fc5b0ae330acce4594b33df41b442de0beff9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_20.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1880664,
-  "sha256": "7df840397ef6b1d8ed8da107ae04a619a88e6448d1fa829e2e1ed424cb0f2abd"
+  "size": 1880804,
+  "sha256": "441b9006b1c886b3372ed7393e299bb53fdfbc0c774e5b3de14efe673b5b59d9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_21.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1452816,
-  "sha256": "f9b240504af96e4d63f9653c31b6789615a9514b8f2c1a75b6b226251729b152"
+  "size": 1453820,
+  "sha256": "f7f4829bb461e7987c23225512ebdd3d69d8420cc3334ed3ee57221751e9254d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_22.adt": {
   "owner": "landscape",
@@ -1382,26 +2384,32 @@
  "World\\Maps\\Kalimdor\\Kalimdor_34_24.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1805870,
-  "sha256": "a03ba6df83ef7bfb4d6d92f8b74c122754f94288e5eee1de905b2eb43b9a96c5"
+  "size": 1805602,
+  "sha256": "f00ebbad9b65de68c3116c222c8e0d2b77f55b1c8de65308141a1558b9e2f42d"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_34_25.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1955319,
+  "sha256": "627773297ff473dac6822bd1e93046b81b7c69deccbae809467216df8161ae69"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1994811,
-  "sha256": "2cbd2792dd9e09be2763a47b43a5e373152a1ae69bbf29e1fa6627612823efec"
+  "size": 1994931,
+  "sha256": "0ac85cd6c69f91bf53d0cb4f3ea1c652f995833b8baa45dfccd9c999825c7efc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2038025,
-  "sha256": "1b6bc102e76865864dbcc140018bfce079aea5ead5ede578f731454db524b83d"
+  "size": 2038229,
+  "sha256": "c0671d7ea1c7eed20ffc9eeb48d1e29f7d46da126a002d52aed110d6fe88e9c3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2031807,
-  "sha256": "65ece39b4ed5194de0a91fa3742aa33acdbc48f740da1fc28fa5aed728c157e1"
+  "sha256": "2edf402fb1c0eba150724a78d5068d0ecd305bc26594147adfa0f48cad7c4b65"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_38.adt": {
   "owner": "landscape",
@@ -1412,32 +2420,32 @@
  "World\\Maps\\Kalimdor\\Kalimdor_34_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 935187,
-  "sha256": "a0e473b8ef92a74b69f10c485741e4aeef7195a85a12067b1ee5f8166ef7cd70"
+  "size": 1059027,
+  "sha256": "2a39f28d7b411b82216ffd8a8f3ced68198fb3100a9f946fb171f593924bf2a5"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1335140,
-  "sha256": "dc00840c0b373e49c8d7a9d0f2c7b7e9884de051d42aa6e49e6b0edf556b3405"
+  "size": 1472062,
+  "sha256": "2ff0419ef635db8c1b401f5de3671b76a99c06eaf1065e68e5e949a963ad92bc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1634922,
-  "sha256": "806659ab818ea25c22a84a2da2af0cc2c5e56355e924fa85124e4250dac11f17"
+  "sha256": "adffd2c3779288b7a7464639f99cda44ea495482f4d97d1a1997f826c171826b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 792800,
-  "sha256": "8d94b45549f226fa5aed1ef037b32a3e98f74ebea9d11c576fef5f9733ff2629"
+  "size": 792904,
+  "sha256": "26e25c707a8720aa6d4aac90ed69b21f166ebef1723d2b1eb2d730129a83b0cb"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1290738,
-  "sha256": "0fe5881f22fb7e0312ea726537fa2db32b3e3f52fd16c7244079fc329f30f914"
+  "size": 1291482,
+  "sha256": "6b06ca7e92bc2e643d9e572816f60a57a3e6124ecbfeddb500017b480f23448e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_34_44.adt": {
   "owner": "landscape",
@@ -1463,35 +2471,41 @@
   "size": 1168057,
   "sha256": "6d3a91bd1a3344c84eb56db1dd207852d51f26d88f83c61c4ac42667a0d51455"
  },
+ "World\\Maps\\Kalimdor\\Kalimdor_35_17.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1496852,
+  "sha256": "9460fe6549dc1a2e7cedcc0a7c5f1bfa18e460a7634ffd14f682506d94ef9607"
+ },
  "World\\Maps\\Kalimdor\\Kalimdor_35_18.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1456132,
-  "sha256": "2ccb45f72d04c442d552f3771e1fee3a38748454f5e1b043ae5cadafdfb0077a"
+  "size": 1456604,
+  "sha256": "d3e4e75e0aa2a95f54f935d3a052b5e8ba146785f7b3389bff0893e8735c4e07"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_19.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2002864,
-  "sha256": "8bf1025834b2a25b2698237b0e22bf5b8969df74cb73dc1b5c7052e409b82e3c"
+  "size": 2002780,
+  "sha256": "9694ce7b33b062c75a40bf9c7f5e2e73ee54ca6f81f09691aab18c8ea3aa3313"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_20.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1708837,
-  "sha256": "d2d7d50a5c3209295f80be356a4a0eed9fdcc5e45488e98fa36722b647b9c75c"
+  "size": 1710613,
+  "sha256": "94c8e61f3079c2d4a2a9cb056870116e7c63f92b8b634a66d6d65101d32a21bb"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_21.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 960387,
-  "sha256": "5285a7418062746e0ff13925fd2ada50fd8e636babd4d177f36a5b43308a048b"
+  "size": 962523,
+  "sha256": "546650a2ea6d02514db5b809f8e1cbfc3f151c887f01c6d5686d4c42494b3936"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_22.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1661685,
-  "sha256": "313a107019cda32c0df3a5e7f9c260c5d156697b88e83c2b2a1867a69ec222f3"
+  "size": 1661701,
+  "sha256": "8f160c8e7688cee14c91349cec1a257d221e34dfc4f6bf1c9b84403c1f82d9f7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_23.adt": {
   "owner": "landscape",
@@ -1509,25 +2523,25 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2008587,
-  "sha256": "f36d30664c2a8008b49b31bd8a9ae948b6aeb05aef566efb6243d5972781049f"
+  "sha256": "c6cd4db428a7e7f5f9dab5d6b3f5d590552266d8701e22a719078fef0265361f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2077710,
-  "sha256": "a3ad0ac727c3b4558894d83177336fe46429d5046b272e0ce2344d40fced50bc"
+  "sha256": "3918138e756ff126a6ca8f81d6d0c6ca6eb7621b6a02d0605155628c7c7dfb61"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2087604,
-  "sha256": "9353f5f257bdf710e64489ea8f12fcd9adc1a85b788f4685fde7c5441fb37d45"
+  "sha256": "da88fd633fa40ec4af5b03075f45f2d9e8b27481a6d193d8c8051886fcdcc45b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1805288,
-  "sha256": "e598c172cac84244920b20a780eadfe5e246b63bb7c1c1757bf4f396adc03fe9"
+  "sha256": "4fbd6f90a5751b23e24709ff9a30576aa0ab57cbf1f6b2b24bc06ecf0ff5d178"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_38.adt": {
   "owner": "landscape",
@@ -1539,73 +2553,91 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1551713,
-  "sha256": "2353775cb58b71cf076dc232d83027482e604f82e1fc1061624647c65bde9f7a"
+  "sha256": "2e20932678d4dde3036bba1528fec5a62a15b7d182b835696a234c3d9966d985"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1738534,
-  "sha256": "6c98c61555c21fc8972b9dce3f436eb53b16e6493829627e73dfa88ad1191884"
+  "size": 1740722,
+  "sha256": "3062601e09fa7a8f0bb89672f17eef582c25d977a6a0f3d6704991140185b45c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1733819,
-  "sha256": "da76774ce42ce5e00fcf851244f32a3437b81fdae3dbb4ccb53bf9295d2d079b"
+  "sha256": "11a2391ff4d8446b1c7edb8d1333c8687bd6ec165284cfe79f78ce636d920b45"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1314435,
-  "sha256": "9a9f60e6d7eb47c64f2c34b4c9f7fda3e20335713f5dd36fd5234f6db2879fef"
+  "size": 1314651,
+  "sha256": "9b7992d501e19e97acc296c446e1230df672ca2c48a4b2984e0cde38883bb513"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1001874,
-  "sha256": "5a8725abc72e055ce8f3ded193094422b02ecfc655bb429872e8906839ac9e0f"
+  "size": 1002522,
+  "sha256": "006a8e57b168817c19bfa3aa984c9bca65b8e20eaab570962b98ebc73edca401"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_44.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2030887,
-  "sha256": "3f7d79366e19cb3f3d86f81f68c0a5b60be7689f6d7f0a3f895728f1e9d7cca3"
+  "sha256": "0decce6ed3d33ccf65e2f145da84ca89428ae9f2d6ac3a6e562f51cfd9f3a848"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_45.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2073433,
-  "sha256": "082bc8c8b46f5f64c9db365c13ecf81542457435b14a611432d8200f732b48b3"
+  "size": 2073437,
+  "sha256": "d8aece5e173b719584807399b1441df1701e76d6c7e3703ffe7aedb4ff0b0c2f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_35_46.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2062792,
-  "sha256": "5802a598f271f059b220fe5f08ac3b165f2074053b1a1fe897b26965128dde46"
+  "size": 2063068,
+  "sha256": "e13ccfd383d731e0d30c5085ae209967335fffc169b4baaf2cf0992a50bc176f"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_35_47.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1358145,
+  "sha256": "c1f3781d9d14281a9873e37d649c494d1f0416bdcd58ca16d9f1ab9f6a43ef7c"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_36_17.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1952774,
+  "sha256": "4c3f22a410e41e396af25d37227c781621f53fd4f7faf5fb4c6e9a5552bad77c"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_36_18.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1804443,
+  "sha256": "b60c501b4c0e88194756f3e2e18936a2ad4e17031311c30070560c06b4609130"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_19.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1691861,
-  "sha256": "b1da4f546f7387d3937b9ec80edc20d74dda05a5bac9078469f5bc53955a64c8"
+  "size": 1692009,
+  "sha256": "e53537323ed16ea5a2bbfbe8ea77c36cfe90241b44eae9483760c8966e56064f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_20.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1563324,
-  "sha256": "6a9399f88cef7ddc991c6f6eccc33942fbd0ef5dff1f5a6fc0e9c805588ad63c"
+  "size": 1564064,
+  "sha256": "615a92353c33c79efbb7cb3ed7b2211685c37ac18b82c376e34c4da818046033"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_21.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1519945,
-  "sha256": "33613ec1bd166704c7deabc55de02ec626266d72b6e7eb6a375f318f2da2e902"
+  "size": 1520385,
+  "sha256": "c107ff8eb07a320756f07dbd12fa9086285764c55f3ef31b7d3eea7d76d77113"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_22.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1622698,
-  "sha256": "fc3c3f79b89b2c1f9113f999341382d25d71a7ee40a547983168965621228208"
+  "size": 1622814,
+  "sha256": "c989fcef1374a1cd5d7566e7aaf5801d2c235bf1e8919deaef9b97d2d09e8be7"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_23.adt": {
   "owner": "landscape",
@@ -1629,79 +2661,103 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1714825,
-  "sha256": "010144dba5f970c9bda8f6160c883d3244ed1918121d2bcfc1033fbeea93ec78"
+  "sha256": "b9834506e711a83e7fee75ae3e02b1a166bba75ac9fc1c8aa803a17dc1df1c40"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2034030,
-  "sha256": "7c61ec8d5c9336944f4fad7ab2874dac2e58e2be328654ac051caeb30f353716"
+  "sha256": "88fad2f8307de7b8b0f91223e17c8bef058acb49f194ecc84db980c3f8ee99dd"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2016293,
-  "sha256": "ff686320526df2b926a2e9adbdcbb2313d9134aa5b7c74d21a8ef642ba2a3bb7"
+  "sha256": "18c5e019e4b1dcfe4f4138e663ef2220ed6ed590585eee240897aedfee9efed4"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1883576,
-  "sha256": "44dc2f349aceab6f3170a4697fd4cffef38b1a8ee343757019f72c38e8916b10"
+  "sha256": "166654fc7fb82cf67e0e93d9c22b5baf689835e341a03d2a36dc8dc8b0c5012a"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_36_38.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1836151,
+  "sha256": "42eb1a1fbd9c5e1e01ae24bdf778e8a9e33e9e03e1296368fcb0bd75876e42e0"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1619858,
-  "sha256": "599b1bb2b3e7bd5088cf83a6364792f77c0fea18c9dbc6b6b25919cbc47e52bc"
+  "sha256": "c0163150c07d5eeabc56b24393ba1b5ddaa51fa9c54165926c819d11ad044ea3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1591370,
-  "sha256": "cbd6197ef7a611f4542910c7d57891f33b86989d1caf63ef0a69334be7321aa1"
+  "sha256": "9be032b903b799a05c42d4310b19d69d07bbf05158f0fad8e8426d5a17dab3e3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1655273,
-  "sha256": "54d3712f54dc794718294b102ce9849d563f310e765d73bc66abfcda849a43b5"
+  "sha256": "0d9e260e2bcaa483e0ad1598dded4f2625ce90d6b90d46691dcfac23c8398b50"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1382255,
-  "sha256": "cf045c19c521c629b5026b3949ee12fd4ca13bc75e77212ca26e5018f0fb20cf"
+  "sha256": "9b3757f293d0ecfd2cce57482a4546f4f40b78031c5ac6a5e33bd8ada14f3a09"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_44.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1281458,
-  "sha256": "1245ba6c238480080988ccbb29bb79d912cd97ffbe51b0c110db047cb6741557"
+  "sha256": "0b628266919236f721ecb8dc2375af6a51466aec2aabcd39ebacd71c4bb60157"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_36_45.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1594626,
-  "sha256": "876ac98b17dd39b7019fc249b2f03f873945279ec40e01369312a16c211c9e41"
+  "size": 1594666,
+  "sha256": "593f8edf4252d290f5675e250d1a64f842ba1599ea644751cd2ab40ea0b07a79"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_36_46.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1555072,
+  "sha256": "6b2742195e2c4c033f7bcfabce6c9e530f948e3683c19785c8517b3fb05e4b94"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_37_16.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1031077,
+  "sha256": "0cd7dfc5b19df9bae3feedf5dc01c1337601cd9709ef4194b2f09fe253765a58"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_37_18.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1507019,
+  "sha256": "881a6d6b5db142dbd880c57652d7683c76537faf3816c1f43b963bc959e53273"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_19.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1727932,
-  "sha256": "9e9c4bf81fd175eb676caa317fe18ac367ea47b29d1f3c73cd72df85e83e4ef1"
+  "size": 1728404,
+  "sha256": "27681d143d3d5ecc36328bc5cdbca6cab1c80fac71a5bb92c7cf54e0ef95db28"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_20.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1412276,
-  "sha256": "308a71d4a8a7ced3db324d2adb5d69139dcf8b488aebccc04af7a36149abf0ca"
+  "size": 1412320,
+  "sha256": "084f033a8c321433385985843beeaa5ca83d054c0d62edbbd3df93fb96b536e9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_21.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1594969,
-  "sha256": "cbee1c683cd527be45a4dd3913136652a130cfa3cf052c65f24cd4a0c6286619"
+  "size": 1594977,
+  "sha256": "fdbcc34bae6e9a0f06413a3eba260eb3b0c523fafb0ee02230ef66fef30c3c50"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_23.adt": {
   "owner": "landscape",
@@ -1725,73 +2781,103 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2076600,
-  "sha256": "04432e942125ee446fcab6d21a25c5b86db34b70aa1e5dabf36f4842fd41b2e2"
+  "sha256": "2476d63131c527586463c584067b6d5de56402d26958ae66570be64c63106f47"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2010431,
-  "sha256": "9f474fc7d5ba5835304dc41a3bc04b349263e2d5a4033609cd9ae52d64515374"
+  "sha256": "5c9d7bda3167a20c854bce02f8cdbb52b80984d7c6b9c9da4cfaf13965e7f404"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1938132,
-  "sha256": "5d3b9f6387ecae166a1591e0e76eadee61e9da404ce03d903af812217998072b"
+  "sha256": "fb87096fc5a69c6bca8c440811d44d697bc97ace0b30fda234733840ca29f90f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1745206,
-  "sha256": "160668eafd4d590ccdb4bdead172a046d05d19d97acc8cb378ac46ee53426f99"
+  "sha256": "dc518bc90eaea130720b57544609ff8a6957d7bd194dca95710e620fe4f2f6fc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1727040,
-  "sha256": "049fee269cee0996f24575519ecd47ee196ad2f62444b5ba443ebe70cd9c931b"
+  "sha256": "c216c466dcd931d9da0553831f19f2cef91c6cd618e2f1876744495eb69d5a3a"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_37_37.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1893518,
+  "sha256": "f17292120b8031fb388e11aedd4046878f9fdb28b6b73a92062e8639077be934"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_38.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1776923,
-  "sha256": "fe254c518dc6e8270d68b094e91da3e246503beab99928329eac828a52b4f78c"
+  "size": 1777231,
+  "sha256": "7486d55b4d8608839d07fe69a0483dd014510d08273da3c8a78306afe0e2eb81"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1683350,
-  "sha256": "b88ce124db6bb0645c8f52c547fd6d1240314b25a8f7d097e76244f838534985"
+  "sha256": "3ea6b7d8b8162ebba6a313900a91cbb90d0943437a87c492f613570c2661cc51"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1734562,
-  "sha256": "f804b2471f023c24713104b80124ec6ea41b531f0f1e47d8bc7e05e739bbf2aa"
+  "sha256": "8f608ff5331026cc105934e402beb00392c46c1b3427ac5a1768331ba4ce3034"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1369723,
-  "sha256": "d95120f40e27bfa7ec6f1300557c988d3bc9700ed5e48886704a0472c9a2d811"
+  "sha256": "5c246121b53656b4a9e59c32e59d6f62290e50751115298115f8ccb6433af0fb"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1578593,
-  "sha256": "ee318047ef0e4be28e0ccca38eef21f945a66bbe4f453666841fb0b9049314c7"
+  "sha256": "c04b26e4cf4a51d33e1b793e2dff96502f9207cba9722fa80d4cc1198a0311a9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1420674,
-  "sha256": "6245fc8ea122516be48d6209de3e480ddba99f6162c19e41632055a53671f973"
+  "size": 1418610,
+  "sha256": "eb89820571b76f0d93110b7628c7b5f338fd4e45591939ad4f6673a1af94df0f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_37_44.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1431256,
-  "sha256": "e39e9e9cf2ce6be7398ffa11b592bb74f64d36a81f1875002a397b77a41fc16e"
+  "sha256": "f68d37545dfaab10481d4cb80f61e9aa194e31b7b63d471843da8a3486ed4229"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_38_16.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 794523,
+  "sha256": "03d3b6269134b97c98a98ada31c4724406d6ecc359eebcefb37469d50f926682"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_38_17.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1363167,
+  "sha256": "57f9bdcdaf798e880e3fd2c0e958dd823dbc0840c61f73e2b35273b817dcd7eb"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_38_18.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 798313,
+  "sha256": "d0c4d171167401f989f34260d5736020aed9513baf1693222b864c8074983194"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_38_19.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1696048,
+  "sha256": "e4344cd3a9f119524ddfeb5730d521c39ca40358234997aaf4bda268635972c1"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_20.adt": {
   "owner": "landscape",
@@ -1833,79 +2919,85 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2055528,
-  "sha256": "1a6b1394cf3e8064b989b10c43670b8b4066a42a36986553441f673a60adf7cc"
+  "sha256": "8d7c316b240caf3baa91cca9359d60cf61ef62a0bb5e34e91ff24a4d30dee453"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2012022,
-  "sha256": "96ec57d6e6a02a33dd5cb08d0fc084ef7eb6011c076e1fe39cb6341f7ce240ab"
+  "sha256": "4208cb5b2b81157166839452ed3cb2b09a06fa31ba5725f2ab79ae791e588506"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1867979,
-  "sha256": "0e568d5378c101f363927bfb4760a1cf9ef2fbb5d92cf1282e3b364907fb54b4"
+  "sha256": "7bf2653788372612e69c876880faec9b111659cee071aaaa7d816f964fc491b9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1877720,
-  "sha256": "f4853b8c857b56d7d10611505524ccdcba90b58e4d9c1a80f482975f9caefc60"
+  "sha256": "c501811d21862985e82320b97e0fe677c74ad6fe5eb859c22e87a1a652a5e1cf"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1910903,
-  "sha256": "2efc5794cee0e7cd6c4c6cf3ad187c66eeb2cd271b1432e01eb8cace3f2731ea"
+  "sha256": "e7d45a29a6c288197a4c96dcbd4d2a1a8c0f9873ac2f1d4216fab818211867fd"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1754002,
-  "sha256": "b38a771b56c89baa50c4850a3a6bc3056371253b4af91e274999617874c04475"
+  "sha256": "1abadb0ceeb154b34fd14d4823afe8d486cf37fc39d163466d56839acf270536"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1779270,
-  "sha256": "2d6175eaecd9768d3597c5345bbb345b26d102c456b756062d36c7adfc54cb08"
+  "sha256": "48e4919aedc94f10eaee45a226b461ac954978916f1ebbaa498f78259ff17f4b"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_38_38.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1695157,
+  "sha256": "6350ba408c61d3fae4890ea3731a22ba3bcce5bce6ed368af75944feae0da6fc"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_39.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1679510,
-  "sha256": "e52b291a1916517d33352d30e12fc5f1a6be8283f11ee38efcfccb8b133e3c17"
+  "size": 1679594,
+  "sha256": "35592c23dfeb5106d010892db3c0c0e55268e1b2eb31d2e47dd188565a9b2174"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1890589,
-  "sha256": "3043686f1451eb92d7f6b62169369bf828f36caae20963f7084da4e492bf1452"
+  "sha256": "cc9be73ccfe2d3d328a933131aaf9b579ae70028c3bc9619c0bca12cd78a934c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1482654,
-  "sha256": "bd77eeefc22906d2346441600b4cf59110b0c201a39afc2b06f5ed6a911f45b6"
+  "sha256": "a154652ebee5afdb7376c85a1c51e47c184202c622188dbf33193879b80a27a8"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_42.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1664696,
-  "sha256": "638cffb24deea34ed9ba19e717b8db19aade24656ddae5ed47e382ed406bbc52"
+  "sha256": "85cd776f4c8a4bf7a6ef152cac82103aa194ddd5b4cdb25610a020e9578c9dae"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_43.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1612652,
-  "sha256": "5b6d9e35115898a31801a1a0a646f3c553aecbc964c3fd7b254a5fe4efbc9fec"
+  "size": 1625036,
+  "sha256": "e55be167d79b628183a282f6521cfb6090ed69426d788321fca9c85f24d8cbdd"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_38_44.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1673960,
-  "sha256": "bb07836d3d4c541481e2311f5d0ba3ab067cb49bff9899b86246509cb2ab97d9"
+  "size": 1678088,
+  "sha256": "94add738bccfe9ac85c2f6e7b2eb51bf0da6e73977580ef7cf6f969a45743091"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_20.adt": {
   "owner": "landscape",
@@ -1935,67 +3027,79 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1491556,
-  "sha256": "53325be0a17cdfdb399deb9afdd8438011a837248d700c05b241edb703d3a760"
+  "sha256": "a011747f3212737ab37e067e45732d4d15b9f8bcbd70959f0e57322fad3be622"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1979102,
-  "sha256": "03231b0c8dde8f91dd75d132e7a2f0150be4af1e9599d4590342ca1e3939699f"
+  "sha256": "90c41e74b198f827d7dfd3d6d2d28da3d5739c5fe70b4ce2bee8d1233be490cd"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 2037021,
-  "sha256": "6a58500630f8b8fee9ee7fdec85a6615092b695c265f757084c676a5e4e6c080"
+  "sha256": "5867af42ef7c860f204deddd2131f3b962213b9015f6f26434b513a2a8d19675"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1584805,
-  "sha256": "0f234b9cdebeb97673c965d60eb3d5b8ef88baaaef237726f45c8dfc7323da0d"
+  "sha256": "36ca89d06861f16a5689c9e12ee9e04883b6ace1fc90fd8674c17bd51c9d6540"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1162973,
-  "sha256": "ddf6fd98987962faf6f44075285eb24590f9a6d0220c76d33f4eb080ca75e122"
+  "sha256": "47a2e7f8b680a6905b88c3282fbcaf4d56b998d1cc7472a29bd42714a4649586"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1499333,
-  "sha256": "63b7b54f6ce69a0762f9c55e8d79d51f0490e872f3e5d10f79153f04549c8554"
+  "sha256": "3c60bedbe579d665767ae0cec41371836a847f4e69b90334d41ab0e6d181909f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1554831,
-  "sha256": "3d47a562736de17fc4048beb1929afc6a3700c195e83be837c9a47045bc6aa3a"
+  "sha256": "ddf200f2e26e93a51fc6f5de2109663a3c77c7e874ccb1b70e233cb22209dfa2"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1452863,
-  "sha256": "cbe236d587bb0a41deeb6b900f1daa7f08d3fdb1281cb9e8fdd7ed7b1e873127"
+  "size": 1453083,
+  "sha256": "70c9835bfdc43118717e8589428c34c2d08f43f6c6284fca26b1a826487f8806"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1519642,
-  "sha256": "d183f6665bbd0a00ea45f952e7aeecb59a36ff826491b0a7f0575ad8996e421b"
+  "size": 1519954,
+  "sha256": "f47b666804ba0d534bb83fd95e8a1f22dcc458c7cbf4dceb16863e0423547636"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_39_33.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1819723,
+  "sha256": "a2a03617782884bb48e3b3aa0b6ed0e1332bd1484e4e83643fe479aeb333d177"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_39_39.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1534273,
+  "sha256": "e82af6e7ff3f826d5496c363e787ff43f12182e087ef17d4b3cd20af2a4875c9"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_40.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1672762,
-  "sha256": "b1420c46036dfc83ac948611fabab38c3cbd4fbc932276292ca4d82714ccf703"
+  "size": 1672890,
+  "sha256": "701a40deebb41e0d74c4cf49ce77f5f1c4bcc1ad8c7f385316257765e7d7ca13"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_41.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1466247,
-  "sha256": "18e0a796866612486ae90e2ee8f8277f2418044e6c108dee3d65d93245013ad9"
+  "size": 1466295,
+  "sha256": "a209b8491aed8d19cc0353a56fec0ad05e5808352bf4091b82e081df9cc0df49"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_39_42.adt": {
   "owner": "landscape",
@@ -2007,25 +3111,25 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1646229,
-  "sha256": "d96569716eb76509be9b8223f2989d202521a7afda1747a60653c58d774f1cfe"
+  "sha256": "8d7bce5812f4e06828226531b6adf85717d033440f0a0b4a5d8c686df979f703"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_21.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1612769,
-  "sha256": "1fc5f2b58ae385f2bb74163d812f5aa53ed8a64eaae3072db589149f034af8fb"
+  "size": 1612849,
+  "sha256": "b3d3940b8f75b9222716ac97104484631f65a9c0a800c66c10b7caa44e5fba49"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_22.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1636766,
-  "sha256": "570c62adbb03887cd56febfe003b6d2bb5a1c6e2fd42f124e111aeecfb1b37c3"
+  "size": 1637054,
+  "sha256": "80a39e7112a3703918fd5d547971cf3e868a736d3db3c0ea64fca84c12b2501a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_23.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1806618,
-  "sha256": "c6eeae64ab5249c2292c4cbea5f07e9fbe12e7362a8b7d466c11c97ca71f215d"
+  "sha256": "ff557140f61777c4d80e4b838c48606f5b336f59753fca658e0406ef9341d521"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_24.adt": {
   "owner": "landscape",
@@ -2036,50 +3140,56 @@
  "World\\Maps\\Kalimdor\\Kalimdor_40_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1992417,
-  "sha256": "2010237588b9877c0b92c3e86ec5e182a941ae4bcd044d459ae59aafaab915c7"
+  "size": 1992573,
+  "sha256": "ad82ab740551f0f19e0f5350c70bf83813833628a8af0754f1a167ebe465385c"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1651611,
-  "sha256": "257dbb486548f04c1840bb23ec28e227701dce21d6582fd7185ab5e69d8ec134"
+  "sha256": "79768df67e0630b1a3402748eee4f3ae010708c0f97cef10028ca089b2dc9fb3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1379029,
-  "sha256": "2d818fadc683d2d632e522a74e7f6cac37b0da3566487dc6b229ae41d74a19dc"
+  "sha256": "2d918a0445960f9201d56e9b946aa11508af13325fc1043cade3741a9a0d5e9a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 619528,
-  "sha256": "b58ed0c5f55eb80e168e22de3cc299ae4bad4968d1d1b9cdb2422a65b4c3eab3"
+  "sha256": "11267f5cffec7af4b6d187f86f22989e6d535cd982f7bd53d11054d804f8a9ac"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1422296,
-  "sha256": "8762d3013b59fcd8f755b37ed127673e6b4e1e44f5f700641dbaf8f4b6bc4ffd"
+  "size": 1422504,
+  "sha256": "61496b6c1f94711d45ff768dd61860957816e9481229a864fc62f56e4b5d29d3"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1657125,
-  "sha256": "d9b8f24efa927975e3389c059a9341628158fcc3390f88a3bd9a61243db5f352"
+  "size": 1657965,
+  "sha256": "7e8a4a36ae51cb26df590374dc6ff2b57f70d990c8e44c6d0dbd48322cc249d0"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1545950,
-  "sha256": "668c5b8fda211a09e27c599e8100d4e938cdf8aff16e946dde7b9165f46196a9"
+  "size": 1546810,
+  "sha256": "82d3743664fec94b8f617cd904d3113ff5c1421900b8cea577dda3aff18c00de"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_32.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1480590,
-  "sha256": "b90345b52a5b9b5f87808e043ca3cf9c9c0a148f27610a8ca2bea4168f011d86"
+  "size": 1480982,
+  "sha256": "ed845074514d6a998b656594a0daaf74cb0e24851d951009e6ccf0bb95bfad10"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_40_33.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1618664,
+  "sha256": "395a35b02978bc4afcbe7a1f3d21277e70d3653aa12f7d7e091faca9470c5f55"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_40_40.adt": {
   "owner": "landscape",
@@ -2109,13 +3219,13 @@
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1367953,
-  "sha256": "7f83b5d8b083dabb3b67c2129ea076a059ca1abe61d9966bc082035d63cbf6ec"
+  "sha256": "7f76d12fb2b9f09ceab5bac13cc67c16228e485fb52a75a636d966ff05d4ab7d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_22.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1633006,
-  "sha256": "80aaacf49e19f8c6c699114e963a306f02ff50af4f1ae79a9aa614257afa8f17"
+  "sha256": "2473091fb75840c6c3d2a960e750d879a97822dde14e9a6f92ef795eb72db7de"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_23.adt": {
   "owner": "landscape",
@@ -2126,50 +3236,56 @@
  "World\\Maps\\Kalimdor\\Kalimdor_41_24.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1853346,
-  "sha256": "0ca806cc77e67c8ae862af19fcad3eb3407f28854ab559edcaf3e9c6af7bc48b"
+  "size": 1853522,
+  "sha256": "9edd4e6daed76fe7157924f25a1fdde14ff3d37f84ecc4fdd298610e461f00ee"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1999320,
-  "sha256": "b204cc9dc097c5534bd1a748ba070e53aac334446483d19d34553512ad5d6221"
+  "size": 1999656,
+  "sha256": "c206bd8deb454e1e2756637bdb6d2bb0c880b41bbf5ab90d1b6681c24d30d313"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
   "size": 1785105,
-  "sha256": "746ab8ecb66c70b8d93188fea48c1e899d439fe25a5d114261b44872c76ac61b"
+  "sha256": "52200db33336dd951b267698b836dd2f2d378d7832f53832715e41467d470f7d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1507286,
-  "sha256": "1e0fabd40e73a831369677a52dba34ae4ffb78c95b5fc64522fef04e4967a689"
+  "size": 1590411,
+  "sha256": "129b3e5c8c21ffae9dfc0ce0befeb193fca9ada9e71847d052b54c075f8cac68"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1221466,
-  "sha256": "c7cefdc44b4a026201f25ca3a9f08fc631aefca587d6c10764eaa376c6a956b6"
+  "size": 1229722,
+  "sha256": "282b5b60e07ac5d46b147dc2b991936412ec6362a8eb032f847cf1dc6891a54e"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1708413,
-  "sha256": "83c9d606c7902e872fd2605c0aaf374ffa2ef2c0663dc550f43ff821b48b053f"
+  "size": 1708589,
+  "sha256": "c2550efa805fd12d089d67bb6df5878ca2b0c71bd9e336c107b6b80f08917ade"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1626153,
-  "sha256": "a7fba14dbd5ad55fa8186c8f226f68d877b141fef7475a6f3c26bf0f8310aad5"
+  "size": 1626897,
+  "sha256": "a314febdbadfe8592e2d9a46b142489eb1891acd546fe4f62c60fde40bf3438b"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_41_31.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1548858,
-  "sha256": "1d1243bcb3c9fb0ecc5150a1eca289dc88fcb126fe8ee730e793ad56922b04f1"
+  "size": 1549730,
+  "sha256": "9cc5ab924b86d4f36e3ef64c3e3f7dea8305fe414258f1c1a047f713fc713d86"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_41_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1554641,
+  "sha256": "5dd6793c1752b0823e3a9608a9c501584afb4e10aaa8f9ea8b4e77b50914301d"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_42_22.adt": {
   "owner": "landscape",
@@ -2186,44 +3302,74 @@
  "World\\Maps\\Kalimdor\\Kalimdor_42_24.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1857415,
-  "sha256": "d28a85b03078f87bfa6c416bebecb05cab695d558c9e21e23f577d98719dd70a"
+  "size": 1857823,
+  "sha256": "32e703ddd43b48eb0042662112703603c22fd84873ba4734d9896897d987dae6"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_42_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1516685,
-  "sha256": "669a6a93bd6a207a2470b1e26f078d59037051895ad92ba3cb8e1189960910ad"
+  "size": 1516889,
+  "sha256": "1bdc165a6f1e86e01b3630dfa93e1ecc140a3f285d3f627e0e6f45a3796dbdf8"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_42_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1853097,
-  "sha256": "31cc865c3a5a4904e1eb537f8c68a1812cf0dad62bc1cbe2a8b647ec5acc28af"
+  "size": 1853217,
+  "sha256": "6b5a702392167bf7f587fbc2b67abdf1eb087e91b3e01ec3c602e174b7d9a937"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_42_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1613102,
-  "sha256": "989340f4ec35416f1d4a586d0e88d2e308c8c1bb00a4f93ffcc4de3c9be1f606"
+  "size": 1644122,
+  "sha256": "4375d51759bfec733114a8dd6a7504246a7a28d530dfc18725dcf1447167d72d"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_42_31.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1209860,
+  "sha256": "08aca29b014158cbbe2362e452408f1c5d4bbe19cf2a80ebc5af17571a0ff254"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_42_32.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1350689,
+  "sha256": "e90ee15da8f6b36e302718f67a64207b03734961293fcdc727783881e334af37"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_43_23.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1829013,
+  "sha256": "56888af47ef0fb329398c9ed35f1d8674ca5dd046e67ea119eba660e625b8a20"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_43_24.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1765003,
-  "sha256": "e32145f8ce56d32eaac1916716fd95443a12e9201d1f2b126453e74fca42fc33"
+  "size": 1765523,
+  "sha256": "c65b678f6f410bfd2111dd340b2be5cbefe65bc7ad97ee938cbe48f9c232ef9f"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_43_25.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1811295,
-  "sha256": "f09e5b724b4424903c00b9008d7ee633bf25fafde53c618305322afd17c2b1c0"
+  "size": 1811511,
+  "sha256": "beee0fc98e68d3625bcd719ea471bbfa0ad0fb405f11538e429be2e15543d52a"
  },
  "World\\Maps\\Kalimdor\\Kalimdor_43_26.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author",
-  "size": 1726540,
-  "sha256": "075968df6dbc5d70b34f61dc0480fa454cfe13fd2fbba2e00b3c322535d0ea9e"
+  "size": 1726676,
+  "sha256": "e0c9b555789735f1a14fc6e357371c09e17c9ce3f30471d08e822b1c9e431fb0"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_43_27.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1828606,
+  "sha256": "8a1731bef27f582fe752fd161bcab0c1f1b7d8b931d5428e24cc6960a7e1eb01"
+ },
+ "World\\Maps\\Kalimdor\\Kalimdor_44_27.adt": {
+  "owner": "landscape",
+  "origin": "Blizzard's map, reworked by the author",
+  "size": 1889096,
+  "sha256": "e03fb8abe937ba18dd5206e63ece530eb4b08f4f4ce188b1179eb353ef2e62f8"
  },
  "World\\wmo\\Ashes\\AshesCityB.wmo": {
   "owner": "ashes-of-lordaeron",
@@ -3752,98 +4898,98 @@
  "world\\maps\\azeroth\\azeroth_29_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1745102,
-  "sha256": "bfcc7ce653f3894d4834c2224bfe4cf04a8b59f9db4088c924c56515bdc19852"
+  "size": 1745246,
+  "sha256": "8882843f565aa8f366407e975c6e8ac104e14d7c83a2624c9875dfc2a18c4e71"
  },
  "world\\maps\\azeroth\\azeroth_29_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1716727,
-  "sha256": "38af505fbada6b5c85d3ac86f9264fddff81b988274645d426f6ab6300246e49"
+  "size": 1716831,
+  "sha256": "de045f0e529a8278d313908daf9e893e401bca2b277526d69e87d8f4d8d4f6f9"
  },
  "world\\maps\\azeroth\\azeroth_29_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 2193589,
-  "sha256": "bcc7ee07c186879503e86d3c84e300e8bda6b0c8bb2e4d72d6b2e96cc6c6da31"
+  "sha256": "9e12477bbd8e4086ec85500a699ddf5ebb29d780192b96e1076ecb1c181bdab5"
  },
  "world\\maps\\azeroth\\azeroth_29_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2102209,
-  "sha256": "8cf8a6103ac71c51c0d9294c63ca80816cf4579ce6a1d32b4f181bc26cad5159"
+  "size": 2106883,
+  "sha256": "12541fd7dd24953854a181e29d3e91f14fe350ba3d524969cc912e1e43f1a278"
  },
  "world\\maps\\azeroth\\azeroth_30_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1698467,
-  "sha256": "29983a3448f7a4b588e2bae9ba78e42efc27dde7c9ce51d13515ba4862446f68"
+  "size": 1699651,
+  "sha256": "bc988cca606a3073953d715a947cde786ef1c097e7dbf56fa088afa4f8bae562"
  },
  "world\\maps\\azeroth\\azeroth_30_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1705528,
-  "sha256": "ac504167570e85bcedf1dbd7e9d502bfd5cf2b23653a4f731027add0107b9656"
+  "size": 1705976,
+  "sha256": "6ec83f8272e2b0efdaec8ef546659385ab7b530ac44f06b05a21531865a3ee64"
  },
  "world\\maps\\azeroth\\azeroth_30_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1461253,
-  "sha256": "c16ad56c8e6ad7f6f16c8e674101219b27eed0b4da3695c3359e2cc94421ec92"
+  "size": 1461677,
+  "sha256": "720c0473faa1dd6c16662e62efb9d87944c699b01bc31b9c7aa56503b1dfb64b"
  },
  "world\\maps\\azeroth\\azeroth_30_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1490968,
-  "sha256": "76d731d2d083b07ca43a0171d07122f6ecf9ea934d1436d36370e184e87d7f63"
+  "size": 1492047,
+  "sha256": "fd9080f008c4928917ad4be0d1be1560906b8e592b9b3d35abb51bfb2be4a8e8"
  },
  "world\\maps\\azeroth\\azeroth_31_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1715883,
-  "sha256": "8e7b0d027501c5ee77bee109ce4dc43c01aacbaf3cb84803cb96eb6450b1d966"
+  "size": 1716079,
+  "sha256": "3490b0340af6e319d5170b31fa83089d221a015c2b61074a5f627e84445ee802"
  },
  "world\\maps\\azeroth\\azeroth_31_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 2025594,
-  "sha256": "4219bd2bf5db48df77474b8b20ae7c7c5b919d249520708636d82e1e54ac303f"
+  "size": 2025990,
+  "sha256": "e0f52f8773f6554f884c9ad2b63f240813580842d3cb67b7f9f699aea1da6f28"
  },
  "world\\maps\\azeroth\\azeroth_31_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1892130,
-  "sha256": "3db26053449f0a0b1e63e2e56cb7b3f6dac32a7c4e28a18b4a024f07558c47e3"
+  "size": 1892334,
+  "sha256": "c4329c4ce50fdfa3caafe3be70b80fe7f6e869d86429ab491f53c4ff0107b9c5"
  },
  "world\\maps\\azeroth\\azeroth_31_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1493834,
-  "sha256": "32ff7c8a87e69c1798ee0d7f003041e9e22af898e0eccdc9973abdbf70c2de30"
+  "size": 1494126,
+  "sha256": "89095c0c1972caa91085ec81f8d1e0468822aae910b78c54f0c70c5f2c480683"
  },
  "world\\maps\\azeroth\\azeroth_32_27.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1674241,
-  "sha256": "fcca2f1a9bf142d4b26e81d068b385a78f763ca97d13f2ba9d10f42debd3c36f"
+  "sha256": "560bb9307e9eb4584ab62841fc6a49dc00c56ccfa2a19c3cd13e594414c68dd6"
  },
  "world\\maps\\azeroth\\azeroth_32_28.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1876895,
-  "sha256": "e6c1650cbee677fc8a2b10069c93e24f2fe66a5127d0d94eafd3ff01dbc3c658"
+  "size": 1877239,
+  "sha256": "a27589f091a00ccdb14debef77e5e657b443d4b290776ac6f9f0174d0002bb76"
  },
  "world\\maps\\azeroth\\azeroth_32_29.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
-  "size": 1886708,
-  "sha256": "fcf81b0dd6970ed087539f8b342826d83edaf366a287b9cdc35b2b81fe4f0550"
+  "size": 1886800,
+  "sha256": "1fc4f830209cd37e914f61d522f8b6f29281237f11cffa20fa246d56ec5710d7"
  },
  "world\\maps\\azeroth\\azeroth_32_30.adt": {
   "owner": "landscape",
   "origin": "Blizzard's map, reworked by the author; some squares around the Ruins of Lordaeron from Open Azeroth, used with permission",
   "size": 1536512,
-  "sha256": "3f2beb8101c05f6768acd34e9e082bbec7789120be863692f33ee2de476a4d69"
+  "sha256": "5b040711850798974bc8c985f052553e2d906be884f96116ead0751a78818235"
  },
  "world\\wmo\\lorderon\\undercity\\undercity.wmo": {
   "owner": "landscape",
