@@ -15,6 +15,17 @@ It has no quests of its own. It holds what several mods can't each bring along, 
 
 At the start the server's log says `Cornerstone 1.1.0`. Each mod says there as well whether it has found the core.
 
+## Extracting Server Maps
+Patch-X has several landscape changes (including elevation changes and object additions); extracting new server maps is **necessary!**
+
+1. Make a copy of `patch-X.mpq` in your WoW Data folder, **and rename it to `patch-4.mpq` or `patch-5.mpq`; whichever number you have free** (the AzerothCore extraction tools read only data in patches that are numbered).
+2. Follow the instructions here: https://www.azerothcore.org/wiki/windows-server-setup `(Option 2: Extract Files Yourself)` **IMPORTANT: If you didn't build the tools back in CMake, you need to revisit that step and make sure `TOOLS_BUILD` is set to `all`** (https://www.azerothcore.org/wiki/windows-core-installation)
+3. Copy the new files from extraction into a new folder called `Data` - if you already have this folder, delete the files inside and copy over the newly extracted ones from the previous step.
+4. Remove the patch-X copy you made (the **numbered one**: eg. `patch-4.mpq`, or `patch-5.mpq`, or `patch-8.mpq` - whatever number you gave it), keep only `patch-X.mpq`.
+5. Play the game.
+
+Whenever a new update has landscape changes, you need to repeat the same process again. **Each release has a table that explains if server maps are needed or not**. 
+
 ### Together with Individual Progression's client patches
 Its optional patches S and V contain four tables that the core needs too: `Item`, `Spell`, `SkillLineAbility` and `SkillRaceClassInfo`. The client uses the table of the highest patch, so the plain build of the core hides theirs. `tools/build_client.py` builds the core on top of their tables, so that both stay in force (`--over`).
 
